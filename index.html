@@ -147,6 +147,131 @@ input[type=number],input[type=time],input[type=text],input:not([type]),textarea,
 .card2.an2{background:linear-gradient(135deg,rgba(124,58,237,.18),rgba(236,72,153,.14))}.card2.an3{animation:pulse 1.8s ease-in-out infinite}.card2.an4{background:linear-gradient(135deg,rgba(245,158,11,.22),rgba(250,204,21,.12))}
 @media (prefers-reduced-motion:reduce){.annb,.annb *,.card2.an3{animation:none!important}}
 .emo{display:flex;flex-wrap:wrap;gap:2px;padding:4px 0}.emo[hidden]{display:none}.emo button{border:0;background:none;font-size:22px;padding:2px 5px}
+
+/* Étape 1 — accueil, choix de langue et authentification bilingues */
+.auth-overlay{display:flex;align-items:flex-start;justify-content:center;padding:clamp(18px,5vh,48px) 16px 36px;background:radial-gradient(circle at 50% 0%,rgba(99,102,241,.13),transparent 42%),var(--bg)}
+.auth-shell{width:100%;max-width:440px;margin:auto!important}
+.auth-top{display:flex;align-items:center;justify-content:space-between;margin:0 auto 18px;max-width:440px}
+.auth-brand{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:-.2px}.auth-brand-mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,#344e91,#7465de);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:0 5px 14px rgba(66,78,160,.2)}.auth-brand-name{font-size:14px}
+.auth-language-switch{display:flex;gap:3px;padding:3px;border-radius:999px;border:1px solid var(--ln);background:var(--card)}.auth-language-switch button{border:0;background:transparent;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:800;color:var(--mu)}.auth-language-switch button.on{background:var(--navy);color:#fff}
+.auth-card{padding:clamp(22px,5vw,32px);background:var(--card);border:1px solid var(--ln);border-radius:25px;box-shadow:0 16px 44px rgba(31,54,91,.09);max-width:440px;margin:0 auto!important}
+.auth-logo{width:58px;height:58px;border-radius:19px;margin:0 auto 13px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(79,70,229,.13),rgba(14,165,160,.10));font-size:28px}
+.auth-kicker{text-align:center;font-size:9px;letter-spacing:.2em;font-weight:900;color:var(--navy);opacity:.8;margin-bottom:8px}.auth-title{text-align:center!important;font-size:26px!important;font-weight:850!important;letter-spacing:-.7px!important;margin:2px 0 6px!important;color:var(--tx)}.auth-subtitle{text-align:center;font-size:13px;line-height:1.55;color:var(--mu);margin:0 auto 22px;max-width:330px}
+.auth-actions{display:grid;gap:10px;margin-top:22px}.auth-primary,.auth-secondary,.auth-google{width:100%;min-height:49px;border-radius:14px;padding:12px 16px;font:inherit;font-size:14px;font-weight:750;display:flex;align-items:center;justify-content:center;gap:10px;transition:transform .14s,box-shadow .14s,background .14s}.auth-primary{border:0;background:linear-gradient(135deg,#354e94,#6559d6);color:#fff;box-shadow:0 7px 18px rgba(69,78,163,.22)}.auth-primary:active{transform:translateY(1px)}.auth-secondary{border:1px solid var(--ln);background:var(--card);color:var(--tx)}.auth-google{border:1px solid var(--ln);background:var(--card);color:var(--tx);margin-top:4px}.auth-google-g{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;font-weight:900;font-size:16px;color:#4285f4;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.auth-divider{display:flex;align-items:center;gap:12px;color:var(--mu);font-size:10px;text-transform:uppercase;letter-spacing:.12em;margin:17px 0 10px}.auth-divider:before,.auth-divider:after{content:"";height:1px;background:var(--ln);flex:1}
+.auth-language-list{display:grid;gap:10px;margin-top:22px}.auth-language-option{display:flex;align-items:center;gap:14px;width:100%;padding:16px;border:1px solid var(--ln);border-radius:16px;background:var(--card);text-align:left;color:var(--tx)}.auth-language-option.selected{border:2px solid #6559d6;padding:15px;background:rgba(99,102,241,.07)}.auth-language-flag{font-size:27px}.auth-language-copy{display:grid;gap:2px;flex:1}.auth-language-copy b{font-size:15px}.auth-language-copy small{font-size:11px;color:var(--mu)}.auth-language-check{font-size:20px;color:var(--navy);font-weight:800}.auth-privacy-note{text-align:center;font-size:10px;line-height:1.5;color:var(--mu);margin:19px auto 0;max-width:340px}
+.auth-back{display:inline-flex;border:0;background:none;color:var(--mu);font-weight:650;padding:3px 0 15px;font-size:12px}.auth-form{display:grid;gap:12px}.auth-field{display:grid;gap:6px;min-width:0}.auth-field-label{font-size:11px;font-weight:750;color:var(--tx)}.auth-input{display:block;width:100%;height:47px;padding:0 13px;border:1px solid var(--ln);border-radius:12px;background:var(--bg);color:var(--tx);font:inherit;font-size:13px;outline:none}.auth-input:focus{border-color:#6559d6;box-shadow:0 0 0 3px rgba(99,102,241,.12)}.auth-password-row{display:flex;align-items:center;border:1px solid var(--ln);border-radius:12px;background:var(--bg);overflow:hidden}.auth-password-row:focus-within{border-color:#6559d6;box-shadow:0 0 0 3px rgba(99,102,241,.12)}.auth-password-input{border:0!important;box-shadow:none!important;background:transparent!important;flex:1;min-width:0}.auth-eye{width:46px;height:45px;flex:none;border:0;background:transparent;color:var(--mu);display:grid;place-items:center}.auth-eye svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.auth-email-edit{margin:14px 0;border-top:1px solid var(--ln);padding-top:12px}.auth-email-edit summary{font-size:11px;font-weight:750;color:var(--navy);cursor:pointer;margin-bottom:8px}.auth-email-edit .auth-input{margin:4px 0 8px}.auth-eye:focus-visible{outline:2px solid #6559d6;outline-offset:-4px;border-radius:8px}.auth-helper{font-size:10px;color:var(--mu);margin:-5px 0 0}.auth-strength{margin-top:-2px}.auth-strength-head{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:var(--mu);margin-bottom:6px}.auth-strength-head b{font-weight:800}.auth-strength-head b.level-1{color:#dc6262}.auth-strength-head b.level-2{color:#c18a22}.auth-strength-head b.level-3{color:#169b72}.auth-strength-bars{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.auth-strength-bars i{height:4px;border-radius:9px;background:var(--ln)}.auth-strength-bars i.on.level-1{background:#dc6262}.auth-strength-bars i.on.level-2{background:#d39c37}.auth-strength-bars i.on.level-3{background:#169b72}.auth-match{font-size:10px;color:var(--mu);min-height:12px;margin-top:-7px}.auth-match.good{color:#169b72}.auth-match.bad{color:#dc6262}.auth-message{font-size:11px;line-height:1.45;color:#c24e4e;min-height:0}.auth-submit{margin-top:3px}.auth-text-button,.auth-inline-link{border:0;background:none;color:var(--navy);font-size:11px;font-weight:750;padding:8px}.auth-text-button{justify-self:center}.auth-switch{text-align:center;font-size:11px;color:var(--mu);margin:17px 0 0}.auth-inline-link{padding:0 4px}.auth-email-display{padding:12px;border:1px solid var(--ln);border-radius:12px;background:var(--bg);text-align:center;font-size:13px;font-weight:750;overflow-wrap:anywhere;margin:16px 0}.auth-verify-help{text-align:center;font-size:12px;line-height:1.6;color:var(--mu);margin:0 0 14px}.auth-overlay button:disabled{opacity:.55;cursor:wait}
+@media(max-width:380px){.auth-overlay{padding:14px 12px 28px}.auth-card{padding:20px 17px;border-radius:21px}.auth-title{font-size:23px!important}.auth-top{margin-bottom:12px}}
+
+
+
+/* Palette v2 : structure du modèle 1 + bleu nuit/violet du modèle 2 */
+:root{
+ --bg:#101528;--card:#1a2139;--tx:#f4f2ff;--mu:#a9aecb;--ln:#343d5e;
+ --navy:#ad98ff;--ok:#55d5aa;--gold:#f0c66d;--violet:#8a69f5;color-scheme:dark;
+}
+:root[data-theme="light"]{
+ --bg:#f7f5ff;--card:#ffffff;--tx:#1c1833;--mu:#716b8d;--ln:#e5e0f2;
+ --navy:#5635c5;--ok:#159b78;--gold:#c28a2a;--violet:#7b4bea;color-scheme:light;
+}
+body{background:radial-gradient(ellipse at 50% -15%,rgba(123,91,236,.22) 0,rgba(16,21,40,0) 48%),var(--bg)}
+.btn.pri,.go{background:linear-gradient(135deg,#6949d7,#9678ff);color:#fff;border:1px solid rgba(190,174,255,.28);box-shadow:0 6px 20px rgba(101,72,214,.28)}
+.water button.on{background:#7959e8;border-color:#9b83ff;color:#fff}
+.auth-overlay{background:radial-gradient(circle at 50% 0%,rgba(125,92,236,.24),transparent 45%),var(--bg)}
+.auth-brand-mark{background:linear-gradient(135deg,#6341ce,#9677ff);box-shadow:0 6px 18px rgba(101,72,214,.32)}
+.auth-logo{background:linear-gradient(135deg,rgba(139,105,245,.24),rgba(85,213,170,.12));border:1px solid rgba(173,152,255,.14)}
+.auth-card{background:var(--card);border-color:var(--ln);box-shadow:0 18px 52px rgba(0,0,0,.24)}
+.auth-top{color:var(--tx)}
+.auth-primary{background:linear-gradient(135deg,#6949d7,#9678ff);color:#fff;box-shadow:0 8px 22px rgba(101,72,214,.32)}
+.auth-secondary,.auth-google{background:color-mix(in srgb,var(--card) 92%,#ffffff 8%);border-color:var(--ln);color:var(--tx)}
+.auth-google-g{color:#4285f4;background:#fff}
+.auth-language-switch{background:var(--card);border-color:var(--ln)}
+.auth-language-switch button.on{background:#7959e8;color:#fff}
+.auth-language-option{background:var(--card);border-color:var(--ln);color:var(--tx)}
+.auth-language-option.selected{border:2px solid #a58aff;padding:15px;background:rgba(139,105,245,.15)}
+.auth-language-check,.auth-email-edit summary,.auth-text-button,.auth-inline-link{color:#b6a3ff}
+.auth-input{background:#121a30;color:var(--tx);border-color:#3a4568}
+.auth-password-row{background:#121a30;border-color:#3a4568}
+.auth-input::placeholder{color:#8f96b5;opacity:1}
+.auth-input:focus,.auth-password-row:focus-within{border-color:#a58aff;box-shadow:0 0 0 3px rgba(165,138,255,.18)}
+.auth-eye{color:#b8b2d7}
+.auth-eye:focus-visible{outline-color:#a58aff}
+.auth-match.good,.auth-strength-head b.level-3{color:var(--ok)}
+.auth-strength-bars i.on.level-3{background:var(--ok)}
+.auth-strength-bars i{background:#3a4565}
+.auth-email-display{background:#121a30;border-color:#3a4568;color:var(--tx)}
+.auth-divider{color:var(--mu)}
+.auth-divider:before,.auth-divider:after{background:var(--ln)}
+.auth-privacy-note,.auth-subtitle,.auth-switch,.auth-verify-help{color:var(--mu)}
+
+/* Barre inférieure : icône + libellé court, largeur réservée et texte sans retour */
+.tabs{
+ position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;align-items:stretch;justify-content:center;
+ gap:4px;padding:7px max(8px,env(safe-area-inset-right,0px)) calc(7px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));
+ border-top:1px solid var(--ln);background:color-mix(in srgb,var(--card) 94%,transparent);
+ -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 -8px 26px rgba(0,0,0,.22);
+}
+.tabs button{
+ position:relative;display:flex;flex:1 1 0;min-width:0;max-width:120px;min-height:64px;margin:0;padding:6px 2px 7px;
+ flex-direction:column;align-items:center;justify-content:center;gap:3px;overflow:hidden;
+ border:0;border-radius:12px;background:transparent;color:var(--mu);font-size:10px;font-weight:650;line-height:1.05;
+ white-space:nowrap;touch-action:manipulation;transition:background .16s ease,color .16s ease,transform .16s ease;
+}
+.tabs button.on{padding-top:6px;border:0;color:#c6b8ff;font-weight:800;background:rgba(139,105,245,.17);box-shadow:inset 0 2px 0 #a58aff}
+.tabs button:focus-visible{outline:2px solid #a58aff;outline-offset:-3px}
+.tab-icon{width:22px;height:22px;display:grid;place-items:center;flex:none}
+.tab-icon svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabs button.on .tab-icon svg{stroke-width:2.1}
+.tab-label{display:block;width:100%;max-width:100%;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;font-size:10px;letter-spacing:-.12px}
+.tab-badge{position:absolute;top:1px;left:calc(50% + 5px);min-width:16px;height:16px;padding:0 4px;display:grid;place-items:center;border:2px solid var(--card);border-radius:999px;background:#df4265;color:#fff;font-size:9px;font-weight:800;line-height:1}
+.wrap{padding-bottom:120px}
+@media(max-width:380px){
+ .tabs{gap:1px;padding-left:4px;padding-right:4px}
+ .tabs button{max-width:none;padding-left:1px;padding-right:1px;min-height:62px}
+ .tab-icon{width:20px;height:20px}
+ .tab-icon svg{width:18px;height:18px}
+ .tab-label{font-size:9.4px;letter-spacing:-.2px}
+}
+@media(min-width:700px){.tabs{gap:8px}.tabs button{min-height:66px}.tab-label{font-size:10.5px}}
+@media(prefers-reduced-motion:reduce){.tabs button{transition:none}}
+
+
+/* Étape 2 — assistant guidé du profil étudiant */
+.ob-shell{max-width:620px!important}
+.ob-shell .auth-card{max-width:620px!important;padding:clamp(20px,4vw,30px)}
+.ob-progress-line{height:6px;border-radius:999px;background:#303958;overflow:hidden;margin:14px 0 5px}
+.ob-progress-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#6949d7,#a58aff);transition:width .2s ease}
+.ob-progress-caption{font-size:10px;color:var(--mu);text-align:right;margin-bottom:13px;font-weight:700;letter-spacing:.04em}
+.ob-page-title{font-size:21px!important;text-align:left!important;letter-spacing:-.4px;margin:5px 0 5px!important;color:var(--tx)}
+.ob-page-desc{font-size:12px;line-height:1.55;color:var(--mu);margin:0 0 18px}
+.ob-panel{display:grid;gap:13px}
+.ob-panel .auth-field{margin:0}
+.ob-select{appearance:auto;padding-right:12px}
+.ob-field-caption{font-size:11px;font-weight:800;color:var(--tx);margin:5px 0 -5px}
+.ob-choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ob-choice{display:flex;align-items:center;gap:8px;min-height:46px;text-align:left;padding:9px 10px;border:1px solid var(--ln);border-radius:13px;background:#141d35;color:var(--tx);font-size:11px;line-height:1.3}
+.ob-choice.selected{border-color:#a58aff;background:rgba(139,105,245,.16);color:#e7deff}
+.ob-choice-check{width:20px;height:20px;flex:none;border-radius:7px;display:grid;place-items:center;background:#303958;color:#d4c8ff;font-size:12px;font-weight:900}
+.ob-choice.selected .ob-choice-check{background:#7654df;color:#fff}
+.ob-textarea{width:100%;min-height:82px;border:1px solid var(--ln);border-radius:12px;padding:11px 12px;background:#121a30;color:var(--tx);font:inherit;font-size:13px;resize:vertical}
+.ob-info-card{padding:16px;border:1px solid #4c3a83;border-radius:16px;background:linear-gradient(145deg,rgba(102,72,207,.18),rgba(25,34,60,.92));color:var(--tx)}
+.ob-info-icon{font-size:26px;margin-bottom:8px}.ob-info-card b{font-size:14px}.ob-info-card p{font-size:11px;line-height:1.55;color:var(--mu);margin:7px 0 0}
+.ob-actions{display:grid;grid-template-columns:1fr 1.35fr;gap:8px;margin-top:18px}
+.ob-actions .auth-primary,.ob-actions .auth-secondary,.ob-actions .auth-text-button{min-height:46px;margin:0;padding:10px 12px;font-size:12px}
+.ob-actions .auth-text-button{grid-column:1/-1;justify-self:center}
+.ob-rating-card{border:1px solid var(--ln);border-radius:14px;padding:11px;background:rgba(20,29,53,.72)}
+.ob-rating-question{font-size:12px;font-weight:750;color:var(--tx)}.ob-rating-hint{font-size:9px;color:var(--mu);margin:4px 0 9px}
+.ob-rating-options{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.ob-rating-option{height:36px;border:1px solid var(--ln);border-radius:10px;background:#121a30;color:var(--mu);font-weight:800}
+.ob-rating-option.selected{background:#7654df;color:#fff;border-color:#a58aff;box-shadow:0 3px 12px rgba(118,84,223,.25)}
+.ob-summary-list{border:1px solid var(--ln);border-radius:14px;overflow:hidden}
+.ob-summary-item{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-bottom:1px solid var(--ln);font-size:11px}
+.ob-summary-item:last-child{border-bottom:0}.ob-summary-item span{color:var(--mu);flex:0 0 38%}.ob-summary-item b{text-align:right;overflow-wrap:anywhere;font-weight:700}
+.ob-diagnostic{border-color:#5a4795;background:rgba(111,81,213,.14)}.ob-profile-status{font-size:11px;color:#a9e5d0;text-align:center;margin:2px 0;font-weight:750}.ob-footnote{color:var(--mu);font-size:10px;line-height:1.5;text-align:center;margin:2px 0 0}
+.ob-validation{margin-bottom:2px;padding:9px 10px;border:1px solid #a94d75;border-radius:10px;background:rgba(185,61,104,.12)}
+.ob-profile-card{margin-top:9px;padding:12px;border:1px solid var(--ln);border-radius:13px;background:rgba(139,105,245,.09)}.ob-profile-card .sub{text-align:left;margin:5px 0 10px}.ob-profile-card .btn{width:100%;margin-top:8px}
+@media(max-width:380px){.ob-choice-grid{grid-template-columns:1fr}.ob-page-title{font-size:19px!important}.ob-actions{grid-template-columns:1fr 1fr}.ob-summary-item{font-size:10px}}
+
 </style>
 </head>
 <body>
@@ -160,7 +285,15 @@ input[type=number],input[type=time],input[type=text],input:not([type]),textarea,
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 var FBC={apiKey:"AIzaSyAqrZqEfz9QTZ9br6Vw0re6cDAhYmPlJ20",authDomain:"suivi-revisions-97ee2.firebaseapp.com",projectId:"suivi-revisions-97ee2",storageBucket:"suivi-revisions-97ee2.firebasestorage.app",messagingSenderId:"781639521579",appId:"1:781639521579:web:fd9e6ceec92b6d63be216e"};
-firebase.initializeApp(FBC);var auth=firebase.auth(),fdb=firebase.firestore(),AU=null,afirst=true,gbusy=0,reqs={},acts={},authMode="in";auth.languageCode="fr";
+firebase.initializeApp(FBC);var auth=firebase.auth(),fdb=firebase.firestore(),AU=null,afirst=true,gbusy=0,reqs={},acts={},authMode="in";
+var uiLang=(function(){try{return localStorage.getItem("rev:lang")||""}catch(e){return ""}})(),pendingGoogleCredential=null;
+var AUTH_TEXT={
+ fr:{app:"Suivi de révisions",tagline:"Organise tes études. Comprends tes cours. Progresse chaque jour.",choose:"Choisis ta langue",chooseSub:"Tu pourras modifier ce choix à tout moment dans les paramètres.",continue:"Continuer",welcome:"Bienvenue",welcomeSub:"Un espace pour mieux organiser tes études et apprendre durablement.",create:"Créer mon compte",login:"Se connecter",google:"Continuer avec Google",or:"ou",already:"Tu as déjà un compte ?",noAccount:"Tu n'as pas encore de compte ?",signup:"S'inscrire",signin:"Connexion",back:"Retour",first:"Prénom",last:"Nom",email:"Adresse e-mail",password:"Mot de passe",confirm:"Confirmer le mot de passe",min:"8 caractères minimum",strength:"Sécurité du mot de passe",weak:"Faible",medium:"Moyen",strong:"Fort",match:"Les mots de passe correspondent.",mismatch:"Les mots de passe ne correspondent pas.",required:"Remplis tous les champs obligatoires.",invalidName:"Le prénom et le nom doivent contenir au moins 2 caractères.",invalidEmail:"Saisis une adresse e-mail valide.",tooShort:"Le mot de passe doit contenir au moins 8 caractères.",working:"Création du compte…",signing:"Connexion…",createBtn:"Créer mon compte",loginBtn:"Me connecter",forgot:"Mot de passe oublié ?",resetSent:"Un lien de réinitialisation vient d'être envoyé. Vérifie aussi les courriers indésirables.",resetPrompt:"Saisis d'abord ton adresse e-mail.",verifyTitle:"Vérifie ton adresse e-mail",verifyBody:"Nous avons envoyé un lien de confirmation à cette adresse :",verifyHelp:"Ouvre ta boîte e-mail, clique sur le lien, puis reviens ici.",verified:"J'ai confirmé mon e-mail",resend:"Renvoyer le lien",sent:"Lien envoyé",resendFail:"Impossible d'envoyer le lien pour le moment. Réessaie plus tard.",changeAccount:"Changer de compte",changeEmail:"Modifier l’adresse e-mail",saveEmail:"Mettre à jour l’adresse",emailChanged:"Adresse modifiée. Un nouveau lien de vérification a été envoyé.",waiting:"Vérification de ton adresse…",notVerified:"L'adresse n'est pas encore confirmée. Ouvre le lien reçu, puis réessaie.",secure:"Ton mot de passe est protégé. Personne dans l'équipe ne peut le consulter.",passwordRule:"Utilise une phrase de passe que tu n'emploies pas ailleurs.",googleError:"La connexion avec Google n'a pas abouti. Réessaie ou utilise ton adresse e-mail.",linkNotice:"Cette adresse possède déjà un compte. Connecte-toi avec ton mot de passe pour associer Google à ce compte.",popupBlocked:"La fenêtre Google a été bloquée. Nous allons essayer une redirection sécurisée.",emailInUse:"Cette adresse possède déjà un compte. Essaie de te connecter.",invalidCredential:"Adresse e-mail ou mot de passe incorrect.",userDisabled:"Ce compte a été désactivé.",tooMany:"Trop de tentatives. Attends quelques minutes avant de réessayer.",network:"Connexion Internet indisponible. Vérifie ton réseau.",generic:"Une erreur est survenue. Réessaie.",passwordUpdated:"Si cette adresse possède un compte, un lien de réinitialisation sera envoyé.",privacy:"Tes informations sont utilisées pour créer et sécuriser ton espace personnel."},
+ en:{app:"Study Tracker",tagline:"Organize your studies. Understand your courses. Make progress every day.",choose:"Choose your language",chooseSub:"You can change this choice later in Settings.",continue:"Continue",welcome:"Welcome",welcomeSub:"A space to organize your studies and build lasting knowledge.",create:"Create an account",login:"Sign in",google:"Continue with Google",or:"or",already:"Already have an account?",noAccount:"Don't have an account yet?",signup:"Sign up",signin:"Sign in",back:"Back",first:"First name",last:"Last name",email:"Email address",password:"Password",confirm:"Confirm password",min:"At least 8 characters",strength:"Password strength",weak:"Weak",medium:"Medium",strong:"Strong",match:"Passwords match.",mismatch:"Passwords do not match.",required:"Complete all required fields.",invalidName:"First and last names must each contain at least 2 characters.",invalidEmail:"Enter a valid email address.",tooShort:"Password must contain at least 8 characters.",working:"Creating your account…",signing:"Signing in…",createBtn:"Create my account",loginBtn:"Sign in",forgot:"Forgot password?",resetSent:"A password reset link has been sent. Check your spam folder too.",resetPrompt:"Enter your email address first.",verifyTitle:"Verify your email address",verifyBody:"We sent a verification link to this address:",verifyHelp:"Open your inbox, click the link, then return here.",verified:"I've verified my email",resend:"Resend verification link",sent:"Link sent",resendFail:"The link could not be sent right now. Please try again later.",changeAccount:"Change account",changeEmail:"Change email address",saveEmail:"Update email address",emailChanged:"Email updated. A new verification link has been sent.",waiting:"Checking your email address…",notVerified:"Your email is not verified yet. Open the link we sent, then try again.",secure:"Your password is protected. No one in the team can view it.",passwordRule:"Use a passphrase you do not use anywhere else.",googleError:"Google sign-in failed. Try again or use your email address.",linkNotice:"An account already exists for this email. Sign in with your password to link Google to that account.",popupBlocked:"The Google pop-up was blocked. We will try a secure redirect.",emailInUse:"An account already exists for this email. Try signing in.",invalidCredential:"Incorrect email address or password.",userDisabled:"This account has been disabled.",tooMany:"Too many attempts. Wait a few minutes before trying again.",network:"No internet connection. Check your network.",generic:"Something went wrong. Please try again.",passwordUpdated:"If an account exists for this address, a password reset link will be sent.",privacy:"Your information is used to create and secure your personal account."}
+};
+function tx(k){var d=AUTH_TEXT[uiLang==="en"?"en":"fr"];return d[k]||AUTH_TEXT.fr[k]||k}
+function setLanguage(code,save){uiLang=code==="en"?"en":"fr";auth.languageCode=uiLang;document.documentElement.lang=uiLang;document.title=tx("app");if(save!==false){try{localStorage.setItem("rev:lang",uiLang)}catch(e){}}}
+if(uiLang)setLanguage(uiLang,false);else auth.languageCode="fr";
 var $=function(s){return document.querySelector(s)};
 function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var SUBJ=[["Biochimie","#e5484d","06h15 – 08h15",["Chapitre lu","Exo 1","Exo 2","Fiche + auto-test"]],
@@ -230,7 +363,7 @@ function badges(dm){var b=[],i,d,e,perf=0;
 var pbusy=0,pdirty=0,ptm;
 function sync(){if(offlineMode||!db||!uid||!P)return;clearTimeout(ptm);ptm=setTimeout(doPush,900)}
 async function doPush(){if(!db||!uid||!P||offlineMode||P.role=="removed")return;if(pbusy){pdirty=1;return}pbusy=1;
- try{var m=JSON.parse(JSON.stringify(stats[uid]||{}));m.nick=P.nick;
+ try{var m=JSON.parse(JSON.stringify(stats[uid]||{}));m.nick=P.nick;m.lang=P.lang||uiLang||"fr";
   // Le rôle vit dans roles/<uid>, document modifiable uniquement par le créateur.
   delete m.role;
   if(P.ck)m.ck=P.ck;m.fil=P.fil||"ph";m.nohof=P.nohof?1:0;m.days=m.days||{};
@@ -240,18 +373,18 @@ async function doPush(){if(!db||!uid||!P||offlineMode||P.role=="removed")return;
   stats[uid]=m;await db.doc("stats/"+uid).set(m)}catch(e){st="Synchronisation refusée ou indisponible"}
  pbusy=0;if(pdirty){pdirty=0;doPush()}}
 async function clearUnboundLocalData(){
- try{var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf("rev:")==0)ks.push(k)}ks.forEach(function(k){localStorage.removeItem(k)})}catch(e){}
+ try{var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf("rev:")==0&&k!=="rev:lang")ks.push(k)}ks.forEach(function(k){localStorage.removeItem(k)})}catch(e){}
  P=null;mem={};
 }
 function roleOf(id){
  // Le statut propriétaire vient de la plateforme, jamais d’une donnée modifiable.
  // Le créateur peut aussi utiliser l’application comme participant.
  if(own&&id===uid&&P&&ASSIGNABLE_ROLES.indexOf(P.role)>=0)return P.role;
- var r=roles[id]&&roles[id].role;if(r==="removed")return "removed";return ASSIGNABLE_ROLES.indexOf(r)>=0?r:"pending"
+ var r=roles[id]&&roles[id].role;if(r==="removed")return "removed";return ASSIGNABLE_ROLES.indexOf(r)>=0?r:"student"
 }
 function applyAssignedRole(){
  if(!P||!uid||offlineMode)return;
- var r=roleOf(uid);if(own&&r==="pending")r=ASSIGNABLE_ROLES.indexOf(P.role)>=0?P.role:"student";
+ var r=roleOf(uid);
  if(P.role!==r){P.role=r;try{localStorage.setItem("rev:profile",JSON.stringify(P))}catch(e){}}
 }
 function mkUser(u,adm){return {id:async function(){return u.uid},isOwner:async function(){return adm},canEdit:async function(){return adm},me:async function(){return {id:u.uid,name:u.displayName||"",email:u.email,isOwner:adm}},
@@ -259,34 +392,135 @@ function mkUser(u,adm){return {id:async function(){return u.uid},isOwner:async f
 auth.onAuthStateChanged(function(u){AU=u;if(afirst){afirst=false;return}gate()});
 async function connect(){if(afirst)await new Promise(function(r){var t=setInterval(function(){if(!afirst){clearInterval(t);r()}},50)});gate()}
 async function gate(){if(gbusy)return;gbusy=1;try{
- if(!AU){aAuth();return}
+ if(!AU){welcome();return}
  if(!AU.emailVerified){aVerify();return}
- var adm=false,act=false;
- try{adm=(await fdb.doc("admins/"+AU.uid).get()).exists}catch(e){}
- if(!adm){try{act=(await fdb.doc("activated/"+AU.uid).get()).exists}catch(e){}if(!act){aCode();return}}
- db=fdb;uid=AU.uid;own=adm;userApi=mkUser(AU,adm);offlineMode=false;$("#ob").hidden=true;await connectDb()}finally{gbusy=0}}
-function aStart(t,sub){var o=$("#ob");o.hidden=false;o.innerHTML="";var h=E("div","hero");h.appendChild(E("div","hl","📚"));h.appendChild(E("h1",null,t));h.appendChild(E("div","sub",sub||""));o.appendChild(h);return o}
-function aInp(o,type,ph,ac){var i=E("input");i.type=type;i.placeholder=ph;i.autocomplete=ac||"off";i.style.cssText="width:100%;margin:6px 0;padding:12px;border:1px solid var(--ln);border-radius:12px;background:var(--card);color:var(--tx);font:inherit";o.appendChild(i);return i}
-function aMsg(o,t){var m=E("div","sub",t);m.style.cssText="text-align:center;margin:10px 0";o.appendChild(m);return m}
-function aOut(o){var x=E("button","btn","Changer de compte / me déconnecter");x.style.cssText="display:block;margin:12px auto";x.onclick=function(){auth.signOut()};o.appendChild(x)}
-function frErr(e){var c=(e&&e.code)||"";return {"auth/invalid-email":"Adresse e-mail invalide.","auth/user-not-found":"Compte introuvable.","auth/wrong-password":"Mot de passe incorrect.","auth/invalid-credential":"E-mail ou mot de passe incorrect.","auth/email-already-in-use":"Cette adresse a déjà un compte : connecte-toi.","auth/weak-password":"Mot de passe trop faible (8 caractères minimum).","auth/too-many-requests":"Trop d’essais. Réessaie dans quelques minutes.","auth/network-request-failed":"Pas de connexion internet."}[c]||"Opération impossible ("+(c||"erreur")+")."}
-function aAuth(){var up=authMode=="up",o=aStart("Suivi de révisions","Pharmacie & médecine · révise, mesure-toi, progresse ensemble"),sg=E("div","seg");
- [["in","Connexion"],["up","Inscription"]].forEach(function(x){var b=E("button",authMode==x[0]?"on":"",x[1]);b.onclick=function(){authMode=x[0];aAuth()};sg.appendChild(b)});o.appendChild(sg);
- var em=aInp(o,"email","Adresse Gmail","email"),pw=aInp(o,"password","Mot de passe"+(up?" (8 caractères minimum)":""),up?"new-password":"current-password"),p2=up?aInp(o,"password","Confirmer le mot de passe","new-password"):null,m=aMsg(o,"");
- var g=E("button","go",up?"Créer mon compte":"Me connecter");o.appendChild(g);
- g.onclick=async function(){var e=em.value.trim().toLowerCase(),p=pw.value;if(!e||!p){m.textContent="Remplis tous les champs.";return}
-  if(up){if(p.length<8){m.textContent="Mot de passe : 8 caractères minimum.";return}if(p!==p2.value){m.textContent="Les deux mots de passe sont différents.";return}}
-  g.disabled=true;m.textContent="Un instant…";
-  try{if(up){var c=await auth.createUserWithEmailAndPassword(e,p);try{await fdb.doc("requests/"+c.user.uid).set({email:e,at:Date.now()})}catch(x){}await c.user.sendEmailVerification()}else await auth.signInWithEmailAndPassword(e,p)}catch(er){m.textContent=frErr(er);g.disabled=false}};
- if(!up){var f=E("button","btn","Mot de passe oublié ?");f.style.cssText="display:block;margin:12px auto";f.onclick=async function(){var e=em.value.trim();if(!e){m.textContent="Entre d’abord ton adresse e-mail.";return}try{await auth.sendPasswordResetEmail(e);m.textContent="E-mail de réinitialisation envoyé (regarde les indésirables)."}catch(er){m.textContent=frErr(er)}};o.appendChild(f)}
- aMsg(o,"🔐 Ton mot de passe est géré par Google : le créateur ne le voit jamais. Un compte par adresse Gmail ; tu peux en créer plusieurs avec des adresses différentes.");aMsg(o,"Version : "+APP_V)}
-function aVerify(){var o=aStart("Vérifie ton e-mail","Lien envoyé à "+AU.email);aMsg(o,"Ouvre Gmail (regarde aussi les indésirables), clique sur le lien, puis reviens ici.");
- var b=E("button","go","J’ai confirmé mon e-mail");b.onclick=async function(){b.disabled=true;try{await AU.reload();await AU.getIdToken(true);AU=auth.currentUser}catch(e){}b.disabled=false;gate()};o.appendChild(b);
- var r=E("button","btn","Renvoyer l’e-mail");r.style.cssText="display:block;margin:12px auto";r.onclick=async function(){try{await AU.sendEmailVerification();r.textContent="Envoyé ✓"}catch(e){r.textContent="Réessaie plus tard"}};o.appendChild(r);aOut(o)}
-function aCode(){var o=aStart("Code de confirmation","Compte : "+AU.email);aMsg(o,"Ton inscription est enregistrée. Dès que le créateur l’approuve, il t’envoie un code à 8 caractères : entre-le ici.");
- var c=aInp(o,"text","CODE");c.style.cssText+=";text-align:center;letter-spacing:4px;text-transform:uppercase";c.maxLength=8;var m=aMsg(o,"");
- var b=E("button","go","Valider mon code");b.onclick=async function(){var v=c.value.trim().toUpperCase();if(v.length<8){m.textContent="Le code a 8 caractères.";return}b.disabled=true;try{await fdb.doc("activated/"+AU.uid).set({code:v,at:Date.now()});gate()}catch(e){m.textContent="Code refusé ou expiré. Vérifie-le ou demande-en un nouveau au créateur.";b.disabled=false}};o.appendChild(b);
- var r=E("button","btn","↻ Vérifier si le créateur m’a approuvé");r.style.cssText="display:block;margin:12px auto";r.onclick=function(){gate()};o.appendChild(r);aOut(o)}
+ var adm=false;try{adm=(await fdb.doc("admins/"+AU.uid).get()).exists}catch(e){}
+ // L'approbation et les codes d'activation ne conditionnent plus l'accès personnel.
+ db=fdb;uid=AU.uid;own=adm;userApi=mkUser(AU,adm);offlineMode=false;$("#ob").hidden=true;await connectDb()
+ }finally{gbusy=0}}
+function aStart(title,sub){var o=$("#ob");o.hidden=false;o.innerHTML="";o.className="ov auth-overlay";var shell=E("div","auth-shell"),top=E("div","auth-top"),brand=E("div","auth-brand");brand.appendChild(E("span","auth-brand-mark","✦"));brand.appendChild(E("span","auth-brand-name",tx("app")));top.appendChild(brand);
+ var switcher=E("div","auth-language-switch"),fr=E("button",uiLang==="fr"?"on":"","FR"),en=E("button",uiLang==="en"?"on":"","EN");fr.type=en.type="button";fr.onclick=function(){setLanguage("fr");if(onboardingScreenActive)studentOnboarding();else aRefresh()};en.onclick=function(){setLanguage("en");if(onboardingScreenActive)studentOnboarding();else aRefresh()};switcher.appendChild(fr);switcher.appendChild(en);top.appendChild(switcher);shell.appendChild(top);
+ var card=E("section","auth-card"),logo=E("div","auth-logo","📚");card.appendChild(logo);card.appendChild(E("div","auth-kicker","LEARN · PLAN · GROW"));card.appendChild(E("h1","auth-title",title));if(sub)card.appendChild(E("p","auth-subtitle",sub));shell.appendChild(card);o.appendChild(shell);return card}
+function aRefresh(){if(!AU){if(!uiLang)aLanguage();else if(authMode==="home")aWelcome();else aAuth()}else if(!AU.emailVerified)aVerify()}
+function aLanguage(){var o=aStart("Choisis ta langue / Choose your language","Sélectionne la langue de l’application. / Select the language for the app.");o.querySelector(".auth-kicker").textContent="LANGUAGE / LANGUE";var topSwitch=o.querySelector(".auth-language-switch");if(topSwitch)topSwitch.hidden=true;var list=E("div","auth-language-list"),draft=uiLang||"fr";
+ [["fr","🇫🇷","Français","French"],["en","🇬🇧","English","English"]].forEach(function(x){var b=E("button","auth-language-option"+(draft===x[0]?" selected":"")),flag=E("span","auth-language-flag",x[1]),copy=E("span","auth-language-copy"),name=E("b",null,x[2]);copy.appendChild(name);copy.appendChild(E("small",null,x[3]));b.appendChild(flag);b.appendChild(copy);b.appendChild(E("span","auth-language-check",draft===x[0]?"✓":"›"));b.onclick=function(){draft=x[0];Array.prototype.forEach.call(list.children,function(el){var selected=el===b;el.classList.toggle("selected",selected);el.lastChild.textContent=selected?"✓":"›"})};list.appendChild(b)});o.appendChild(list);
+ var next=E("button","auth-primary auth-submit","Continuer / Continue");next.type="button";next.onclick=function(){setLanguage(draft);authMode="home";aWelcome()};o.appendChild(next);o.appendChild(E("p","auth-privacy-note","Tu pourras changer de langue plus tard. / You can change your language later."))}
+function aWelcome(){var o=aStart(tx("welcome"),tx("welcomeSub"));var actions=E("div","auth-actions");var c=E("button","auth-primary",tx("create"));c.type="button";c.onclick=function(){authMode="up";aAuth()};actions.appendChild(c);
+ var l=E("button","auth-secondary",tx("login"));l.type="button";l.onclick=function(){authMode="in";aAuth()};actions.appendChild(l);o.appendChild(actions);o.appendChild(E("div","auth-divider",tx("or")));o.appendChild(googleButton());o.appendChild(E("p","auth-privacy-note",tx("privacy")))}
+function aInp(o,type,ph,ac){var i=E("input","auth-input");i.type=type;i.placeholder=ph;i.autocomplete=ac||"off";i.setAttribute("aria-label",ph);return i}
+function aField(o,label,input){var w=E("label","auth-field"),l=E("span","auth-field-label",label);w.appendChild(l);w.appendChild(input);o.appendChild(w);return w}
+function aPasswordField(o,label,ac){var w=E("div","auth-field"),l=E("span","auth-field-label",label),row=E("div","auth-password-row"),i=E("input","auth-input auth-password-input");i.type="password";i.autocomplete=ac;i.placeholder="••••••••";i.setAttribute("aria-label",label);var eye=E("button","auth-eye");eye.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';eye.type="button";eye.setAttribute("aria-label",uiLang==="en"?"Show password":"Afficher le mot de passe");eye.setAttribute("aria-pressed","false");eye.onclick=function(){var show=i.type==="password";i.type=show?"text":"password";eye.innerHTML=show?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.2A10.9 10.9 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3.2 3.8M6.2 6.2C3.5 8 2 12 2 12s3.5 6 10 6c1.4 0 2.6-.3 3.7-.8"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';eye.setAttribute("aria-pressed",show?"true":"false");eye.setAttribute("aria-label",show?(uiLang==="en"?"Hide password":"Masquer le mot de passe"):(uiLang==="en"?"Show password":"Afficher le mot de passe"))};row.appendChild(i);row.appendChild(eye);w.appendChild(l);w.appendChild(row);o.appendChild(w);return {wrap:w,input:i,eye:eye}}
+function strengthOf(p){var n=0;if(p.length>=8)n++;if(p.length>=12)n++;if(/[a-z]/.test(p)&&/[A-Z]/.test(p))n++;if(/\d/.test(p))n++;if(/[^A-Za-z0-9]/.test(p))n++;return n<=2?1:n<=3?2:3}
+function strengthMeter(o){var box=E("div","auth-strength"),label=E("div","auth-strength-head"),txt=E("span",null,tx("strength")),status=E("b",null,tx("weak"));label.appendChild(txt);label.appendChild(status);box.appendChild(label);var bars=E("div","auth-strength-bars");for(var i=0;i<4;i++)bars.appendChild(E("i"));box.appendChild(bars);o.appendChild(box);return {status:status,bars:bars}}
+function updateStrength(meter,p){var n=strengthOf(p),labels=["",tx("weak"),tx("medium"),tx("strong")];meter.status.textContent=p?labels[n]:tx("strength");meter.status.className=p?"level-"+n:"";Array.prototype.forEach.call(meter.bars.children,function(x,i){x.className=p&&i<n?"on level-"+n:""})}
+function authMessage(o){var m=E("div","auth-message");m.setAttribute("role","status");m.setAttribute("aria-live","polite");o.appendChild(m);return m}
+function setBusy(button,busy,label){button.disabled=busy;if(busy){button.dataset.label=button.textContent;button.textContent=label}else if(button.dataset.label){button.textContent=button.dataset.label;delete button.dataset.label}}
+function authError(e){var c=(e&&e.code)||"";var map={"auth/invalid-email":"invalidEmail","auth/email-already-in-use":"emailInUse","auth/weak-password":"tooShort","auth/invalid-credential":"invalidCredential","auth/wrong-password":"invalidCredential","auth/user-not-found":"invalidCredential","auth/user-disabled":"userDisabled","auth/too-many-requests":"tooMany","auth/network-request-failed":"network","auth/popup-blocked":"popupBlocked","auth/popup-closed-by-user":"googleError","auth/account-exists-with-different-credential":"emailInUse"};return tx(map[c]||"generic")}
+async function signInGoogle(message,button){setBusy(button,true,tx("working"));try{var provider=new firebase.auth.GoogleAuthProvider();provider.setCustomParameters({prompt:"select_account"});var result=await auth.signInWithPopup(provider);if(result&&result.additionalUserInfo&&result.additionalUserInfo.isNewUser){try{localStorage.setItem("onboarding_pending_uid",result.user.uid)}catch(x){}}}catch(e){var c=e&&e.code;if(c==="auth/account-exists-with-different-credential"){try{pendingGoogleCredential=firebase.auth.GoogleAuthProvider.credentialFromError(e)}catch(x){pendingGoogleCredential=null}authMode="in";aAuth();var notice=$(".auth-message");if(notice)notice.textContent=tx("linkNotice");return}if(c==="auth/popup-blocked"||c==="auth/operation-not-supported-in-this-environment"){try{await auth.signInWithRedirect(new firebase.auth.GoogleAuthProvider())}catch(er){message.textContent=authError(er);setBusy(button,false)}}else{message.textContent=authError(e);setBusy(button,false)}}}
+function googleButton(){var b=E("button","auth-google"),g=E("span","auth-google-g","G");b.appendChild(g);b.appendChild(E("span",null,tx("google")));b.type="button";b.onclick=function(){var m=$(".auth-message")||authMessage($(".auth-card"));signInGoogle(m,b)};return b}
+function aAuth(){var up=authMode==="up",o=aStart(up?tx("create"):tx("login"),up?tx("welcomeSub"):tx("tagline"));var back=E("button","auth-back","‹ "+tx("back"));back.type="button";back.onclick=aWelcome;o.insertBefore(back,o.children[0]);
+ var form=E("div","auth-form"),msg=authMessage(form);var first,last;if(up){first=aInp(form,"text",tx("first"),"given-name");aField(form,tx("first"),first);last=aInp(form,"text",tx("last"),"family-name");aField(form,tx("last"),last)}
+ var em=aInp(form,"email",tx("email"),"email");em.autocapitalize="none";em.spellcheck=false;aField(form,tx("email"),em);
+ var pwf=aPasswordField(form,tx("password"),up?"new-password":"current-password"),p2f=up?aPasswordField(form,tx("confirm"),"new-password"):null,meter=up?strengthMeter(form):null;
+ if(up){form.appendChild(E("p","auth-helper",tx("min")));pwf.input.addEventListener("input",function(){updateStrength(meter,pwf.input.value)});var match=E("div","auth-match");form.appendChild(match);p2f.input.addEventListener("input",function(){match.textContent=!p2f.input.value?"":(pwf.input.value===p2f.input.value?tx("match"):tx("mismatch"));match.className=p2f.input.value?(pwf.input.value===p2f.input.value?"auth-match good":"auth-match bad"):"auth-match"});pwf.input.addEventListener("input",function(){if(p2f.input.value){match.textContent=pwf.input.value===p2f.input.value?tx("match"):tx("mismatch");match.className=pwf.input.value===p2f.input.value?"auth-match good":"auth-match bad"}})}
+ var submit=E("button","auth-primary auth-submit",up?tx("createBtn"):tx("loginBtn"));submit.type="button";form.appendChild(submit);o.appendChild(form);
+ submit.onclick=async function(){var email=em.value.trim().toLowerCase(),password=pwf.input.value;if(!email||!password||(up&&(!first.value.trim()||!last.value.trim()||!p2f.input.value))){msg.textContent=tx("required");return}if(up&&(first.value.trim().length<2||last.value.trim().length<2)){msg.textContent=tx("invalidName");return}if(up&&password.length<8){msg.textContent=tx("tooShort");return}if(up&&password!==p2f.input.value){msg.textContent=tx("mismatch");p2f.input.focus();return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent=tx("invalidEmail");em.focus();return}
+  setBusy(submit,true,up?tx("working"):tx("signing"));try{if(up){var full=(first.value.trim()+" "+last.value.trim()).replace(/\s+/g," "),cred=await auth.createUserWithEmailAndPassword(email,password);await cred.user.updateProfile({displayName:full});try{localStorage.setItem("onboarding_pending_uid",cred.user.uid)}catch(x){}await cred.user.sendEmailVerification();AU=cred.user;aVerify()}else{var signed=await auth.signInWithEmailAndPassword(email,password);if(pendingGoogleCredential){await signed.user.linkWithCredential(pendingGoogleCredential);pendingGoogleCredential=null}}}catch(e){msg.textContent=authError(e);setBusy(submit,false)}};
+ if(!up){var forgot=E("button","auth-text-button",tx("forgot"));forgot.type="button";forgot.onclick=async function(){var email=em.value.trim().toLowerCase();if(!email){msg.textContent=tx("resetPrompt");em.focus();return}try{await auth.sendPasswordResetEmail(email);msg.textContent=tx("passwordUpdated")}catch(e){msg.textContent=authError(e)}};form.appendChild(forgot)}
+ o.appendChild(E("div","auth-divider",tx("or")));o.appendChild(googleButton());var foot=E("p","auth-switch");foot.appendChild(document.createTextNode(up?tx("already"):tx("noAccount")));var toggle=E("button","auth-inline-link",up?tx("signin"):tx("signup"));toggle.type="button";toggle.onclick=function(){authMode=up?"in":"up";aAuth()};foot.appendChild(toggle);o.appendChild(foot);o.appendChild(E("p","auth-privacy-note",tx("secure")))}
+function aVerify(){var o=aStart(tx("verifyTitle"),tx("verifyBody"));var email=E("div","auth-email-display",AU.email||"");o.appendChild(email);o.appendChild(E("p","auth-verify-help",tx("verifyHelp")));var m=authMessage(o);
+ var check=E("button","auth-primary auth-submit",tx("verified"));check.type="button";check.onclick=async function(){setBusy(check,true,tx("waiting"));try{await AU.reload();await AU.getIdToken(true);AU=auth.currentUser;if(AU&&AU.emailVerified){gate()}else{m.textContent=tx("notVerified");setBusy(check,false)}}catch(e){m.textContent=authError(e);setBusy(check,false)}};o.appendChild(check);
+ var resend=E("button","auth-text-button",tx("resend"));resend.type="button";resend.onclick=async function(){try{await AU.sendEmailVerification();resend.textContent=tx("sent");resend.disabled=true;setTimeout(function(){resend.disabled=false;resend.textContent=tx("resend")},30000)}catch(e){m.textContent=tx("resendFail")}};o.appendChild(resend);var edit=E("details","auth-email-edit"),sum=E("summary",null,tx("changeEmail")),editInput=aInp(o,"email",tx("email"),"email");editInput.value=AU.email||"";var editBtn=E("button","auth-secondary",tx("saveEmail"));editBtn.type="button";edit.appendChild(sum);edit.appendChild(editInput);edit.appendChild(editBtn);editBtn.onclick=async function(){var next=editInput.value.trim().toLowerCase();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(next)){m.textContent=tx("invalidEmail");return}if(next===(AU.email||"").toLowerCase()){m.textContent=tx("notVerified");return}setBusy(editBtn,true,tx("working"));try{await AU.updateEmail(next);await AU.sendEmailVerification();AU=auth.currentUser;aVerify()}catch(e){m.textContent=authError(e);setBusy(editBtn,false)}};o.appendChild(edit);var change=E("button","auth-text-button",tx("changeAccount"));change.type="button";change.onclick=function(){auth.signOut()};o.appendChild(change)}
+var ONB_TEXT={
+ fr:{
+  kicker:"CONFIGURATION DE TON ESPACE",step:"Étape",of:"sur",next:"Continuer",back:"Précédent",skip:"Passer cette question",save:"Enregistrer et continuer",finish:"Terminer ma configuration",resume:"Reprendre ma configuration",required:"Choisis un pays, une filière et une année pour continuer.",
+  academicTitle:"Ton parcours universitaire",academicDesc:"Ces informations nous aident à proposer une organisation adaptée à ton système d'études.",country:"Pays dans lequel tu étudies",countryChoose:"Choisir un pays",countryOther:"Précise ton pays",program:"Filière",programChoose:"Choisir une filière",programOther:"Précise ta filière",year:"Année / classe actuelle",yearChoose:"Choisir ton année",yearOther:"Autre année ou niveau",termType:"Organisation de l'année",termChoose:"Choisir l'organisation",semester:"Semestres",trimester:"Trimestres",annual:"Année sans semestre",otherTerm:"Autre organisation",period:"Période actuelle",periodChoose:"Choisir la période",institution:"Établissement (facultatif)",institutionPlaceholder:"Nom de l'université ou de l'école",
+  subjectsTitle:"Tes matières",subjectsDesc:"La bibliothèque des programmes et la liste détaillée des matières seront ajoutées dans une prochaine étape.",subjectsLater:"Nous compléterons cette partie plus tard",subjectsInfo:"Tu pourras sélectionner les matières de ton programme, en ajouter, les renommer, les réorganiser ou en retirer. Aucune matière ne sera imposée maintenant.",subjectsContinue:"Continuer sans choisir mes matières",startNote:"Quelques étapes pour adapter ton espace à tes études et à ta façon d'apprendre.",editNote:"Tu peux mettre à jour tes informations. Tes progrès et ton historique seront conservés.",
+  goalsTitle:"Tes objectifs pour cette année",rankTarget:"Classement souhaité (facultatif)",rankPlaceholder:"Ex. : Top 10, parmi les 5 premiers…",averageTarget:"Résultat ou moyenne visé(e) (facultatif)",averagePlaceholder:"Ex. : 14/20, 80/100, selon ton système…",goalsDesc:"Qu'aimerais-tu améliorer ou accomplir ? Cette partie est facultative : aucun classement ni aucune moyenne ne sont imposés.",goalsPrompt:"Ce qui compte le plus pour moi",goalOptions:["Réussir mes examens","Mieux comprendre mes cours","Mémoriser plus durablement","Être plus régulier","Gagner en autonomie","Améliorer mes résultats"],goalNote:"Un objectif personnel (facultatif)",goalPlaceholder:"Ex. : reprendre confiance et travailler régulièrement…",
+  habitsTitle:"Ta manière d'apprendre aujourd'hui",habitsDesc:"Sélectionne les méthodes que tu utilises actuellement. Tu pourras en découvrir de nouvelles dans l'application.",habitsPrompt:"Comment étudies-tu habituellement ?",habitOptions:["Je lis et relis mes cours","Je souligne ou annote","Je réécris ou fais des fiches","J'utilise des flashcards","Je me teste sans regarder le cours","J'explique à voix haute (Feynman)","Je fais des exercices et QCM","J'étudie avec d'autres personnes","Je n'ai pas encore de méthode fixe"],
+  selfTitle:"Ton ressenti sur ton niveau actuel",selfDesc:"Il s'agit de ton propre ressenti, pas d'une note ni d'un diagnostic. Nous le comparerons plus tard à tes résultats réels.",veryHard:"Très difficile",hard:"Difficile",average:"Moyen",good:"Plutôt facile",veryGood:"Très facile",ratingQuestions:["Comprendre une nouvelle notion","Mémoriser ce que j'étudie","Retrouver une information sans regarder","Utiliser mes connaissances dans un exercice","Garder une routine de travail"],
+  availabilityTitle:"Tes disponibilités",availabilityDesc:"Nous voulons proposer un programme réaliste, adapté à ton quotidien. Ces informations pourront être modifiées dans ton planning.",weeklyHours:"Temps d'étude personnel par semaine",hoursOptions:["Moins de 5 heures","5 à 10 heures","10 à 15 heures","15 à 20 heures","Plus de 20 heures","Variable / je ne sais pas encore"],sessionLength:"Durée de travail qui te convient",sessionOptions:["Courte : 15 à 25 minutes","Moyenne : 25 à 50 minutes","Longue : 50 à 75 minutes","Cela dépend de la tâche"],studyPeriod:"Moment où tu es généralement disponible",periodOptions:["Le matin","L'après-midi","Le soir","À différents moments"],days:"Jours disponibles (facultatif)",daysOptions:["Lun","Mar","Mer","Jeu","Ven","Sam","Dim"],
+  summaryTitle:"Vérifions ton profil",summaryDesc:"Voici les informations de départ. Tu pourras les modifier à tout moment dans ton profil.",notSet:"Non renseigné",edit:"Modifier",diagnosticTitle:"Diagnostic de départ",diagnosticPending:"Il sera proposé lorsque tes matières auront été ajoutées et sélectionnées. Nous n'inventerons pas de questions sans programme ni contenu fiable.",profileStatus:"Profil initial créé · à calibrer avec tes résultats",finishNote:"Tes réponses sont enregistrées dans ton espace personnel. Les habitudes et autoévaluations ne sont pas publiées dans le groupe.",doneTitle:"Ton espace est prêt !",doneDesc:"Nous allons progressivement adapter tes séances à tes résultats, tes disponibilités et tes progrès.",startApp:"Accéder à mon espace",editProfile:"Modifier mon profil d'étude",resumeNote:"Ta configuration a été enregistrée. Tu peux reprendre là où tu t'étais arrêté.",
+  cBenin:"Bénin",cTogo:"Togo",cCI:"Côte d'Ivoire",cSenegal:"Sénégal",cGhana:"Ghana",cNigeria:"Nigeria",cCameroon:"Cameroun",cBurkina:"Burkina Faso",cNiger:"Niger",cMali:"Mali",cGuinea:"Guinée",cFrance:"France",cDRC:"République démocratique du Congo",cOther:"Autre pays",
+  pMedicine:"Médecine",pPharmacy:"Pharmacie",pDentistry:"Odontologie",pNursing:"Sciences infirmières",pOther:"Autre filière",
+  y1:"Première année",y2:"Deuxième année",y3:"Troisième année",y4:"Quatrième année",y5:"Cinquième année",y6:"Sixième année",yOther:"Autre niveau",s1:"Semestre 1",s2:"Semestre 2",t1:"Trimestre 1",t2:"Trimestre 2",t3:"Trimestre 3"
+ },
+ en:{
+  kicker:"SET UP YOUR STUDY SPACE",step:"Step",of:"of",next:"Continue",back:"Back",skip:"Skip this question",save:"Save and continue",finish:"Finish setup",resume:"Resume setup",required:"Choose a country, a study program and a year to continue.",
+  academicTitle:"Your academic path",academicDesc:"These details help us adapt the app to your education system.",country:"Country where you study",countryChoose:"Choose a country",countryOther:"Enter your country",program:"Study program",programChoose:"Choose a program",programOther:"Enter your program",year:"Current year / class",yearChoose:"Choose your year",yearOther:"Other year or level",termType:"Academic year structure",termChoose:"Choose a structure",semester:"Semesters",trimester:"Terms / trimesters",annual:"Annual, no semesters",otherTerm:"Other structure",period:"Current period",periodChoose:"Choose a period",institution:"Institution (optional)",institutionPlaceholder:"University or school name",
+  subjectsTitle:"Your subjects",subjectsDesc:"The programme catalogue and detailed subject list will be added in a later step.",subjectsLater:"We will complete this section later",subjectsInfo:"You will be able to select subjects, add your own, rename, reorder or remove them. No subjects are imposed now.",subjectsContinue:"Continue without selecting subjects",startNote:"A few steps to adapt your study space to your programme and learning habits.",editNote:"You can update your information. Your progress and study history will be kept.",
+  goalsTitle:"Your goals for this year",rankTarget:"Target ranking (optional)",rankPlaceholder:"For example: top 10, among the top 5…",averageTarget:"Target grade or average (optional)",averagePlaceholder:"For example: 14/20, 80/100, depending on your system…",goalsDesc:"What would you like to improve or achieve? This section is optional: no ranking or grade target is required.",goalsPrompt:"What matters most to me",goalOptions:["Pass my exams","Understand my courses better","Remember information for longer","Build a consistent routine","Become more independent","Improve my results"],goalNote:"A personal goal (optional)",goalPlaceholder:"For example: rebuild confidence and study consistently…",
+  habitsTitle:"How you currently learn",habitsDesc:"Select the methods you currently use. You can discover new ones in the app.",habitsPrompt:"How do you usually study?",habitOptions:["I read and reread my courses","I highlight or annotate","I rewrite notes or make summaries","I use flashcards","I test myself without looking","I explain ideas aloud (Feynman)","I practise with exercises and quizzes","I study with other people","I do not have a fixed method yet"],
+  selfTitle:"How you currently assess your skills",selfDesc:"This is your own perception, not a grade or diagnosis. We will later compare it with your actual results.",veryHard:"Very difficult",hard:"Difficult",average:"Average",good:"Rather easy",veryGood:"Very easy",ratingQuestions:["Understand a new concept","Remember what I study","Recall information without looking","Apply knowledge in an exercise","Maintain a study routine"],
+  availabilityTitle:"Your availability",availabilityDesc:"We want to suggest a realistic plan that fits your daily life. You can change these details in your timetable.",weeklyHours:"Personal study time per week",hoursOptions:["Less than 5 hours","5 to 10 hours","10 to 15 hours","15 to 20 hours","More than 20 hours","Variable / not sure yet"],sessionLength:"Study session length that suits you",sessionOptions:["Short: 15 to 25 minutes","Medium: 25 to 50 minutes","Long: 50 to 75 minutes","It depends on the task"],studyPeriod:"When are you usually available?",periodOptions:["Morning","Afternoon","Evening","At different times"],days:"Available days (optional)",daysOptions:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+  summaryTitle:"Review your profile",summaryDesc:"Here is your starting information. You can change it any time in your profile.",notSet:"Not provided",edit:"Edit",diagnosticTitle:"Initial assessment",diagnosticPending:"It will be offered after your subjects have been added and selected. We will not invent questions without a reliable syllabus or course content.",profileStatus:"Initial profile created · to be calibrated with your results",finishNote:"Your answers are saved in your personal space. Your habits and self-assessment are not shared with the group.",doneTitle:"Your space is ready!",doneDesc:"We will gradually adapt your study sessions to your results, availability and progress.",startApp:"Open my study space",editProfile:"Edit my study profile",resumeNote:"Your setup has been saved. You can resume where you left off.",
+  cBenin:"Benin",cTogo:"Togo",cCI:"Côte d'Ivoire",cSenegal:"Senegal",cGhana:"Ghana",cNigeria:"Nigeria",cCameroon:"Cameroon",cBurkina:"Burkina Faso",cNiger:"Niger",cMali:"Mali",cGuinea:"Guinea",cFrance:"France",cDRC:"Democratic Republic of the Congo",cOther:"Other country",
+  pMedicine:"Medicine",pPharmacy:"Pharmacy",pDentistry:"Dentistry",pNursing:"Nursing sciences",pOther:"Other program",
+  y1:"First year",y2:"Second year",y3:"Third year",y4:"Fourth year",y5:"Fifth year",y6:"Sixth year",yOther:"Other level",s1:"Semester 1",s2:"Semester 2",t1:"Term 1",t2:"Term 2",t3:"Term 3"
+ }
+};
+function obT(k){var d=ONB_TEXT[uiLang==="en"?"en":"fr"];return d[k]||ONB_TEXT.fr[k]||k}
+function obAcademicValue(a){if(!a)return obT("notSet");var c=({benin:obT("cBenin"),togo:obT("cTogo"),ci:obT("cCI"),senegal:obT("cSenegal"),ghana:obT("cGhana"),nigeria:obT("cNigeria"),cameroon:obT("cCameroon"),burkina:obT("cBurkina"),niger:obT("cNiger"),mali:obT("cMali"),guinea:obT("cGuinea"),france:obT("cFrance"),drc:obT("cDRC"),other:a.countryOther})[a.country]||obT("notSet");var p=({medicine:obT("pMedicine"),pharmacy:obT("pPharmacy"),dentistry:obT("pDentistry"),nursing:obT("pNursing"),other:a.programOther})[a.program]||obT("notSet");var y=a.year==="other"?a.yearOther:({1:obT("y1"),2:obT("y2"),3:obT("y3"),4:obT("y4"),5:obT("y5"),6:obT("y6")})[a.year]||obT("notSet");var term=a.termType==="semester"?obT("semester")+" "+(a.period||""):a.termType==="trimester"?obT("trimester")+" "+(a.period||""):a.termType==="annual"?obT("annual"):a.termType==="other"?obT("otherTerm"):"";return [c,p,y,term,a.institution||""].filter(Boolean).join(" · ")}
+var onboardingStep=0,onboardingDraft=null,onboardingScreenActive=false;
+function obDefault(){return{academic:{country:"",countryOther:"",program:"",programOther:"",year:"",yearOther:"",termType:"",period:"",institution:""},subjectsDeferred:true,goals:{selected:[],note:"",rankTarget:"",averageTarget:""},habits:[],selfAssessment:{},availability:{weeklyHours:"",sessionLength:"",studyPeriod:"",days:[]}}}
+function obInit(){var base=obDefault(),saved=P&&P.onboardingDraft?P.onboardingDraft:{};if(P&&P.academic&&!saved.academic){saved=Object.assign({},saved,{academic:P.academic,goals:P.goals||base.goals,habits:P.learningHabits||[],selfAssessment:P.selfAssessment||{},availability:P.availability||base.availability})}onboardingDraft=Object.assign(base,saved);onboardingDraft.academic=Object.assign(obDefault().academic,saved.academic||{});onboardingDraft.goals=Object.assign({selected:[],note:"",rankTarget:"",averageTarget:""},saved.goals||{});onboardingDraft.availability=Object.assign(obDefault().availability,saved.availability||{});onboardingDraft.selfAssessment=Object.assign({},saved.selfAssessment||{});onboardingDraft.habits=Array.isArray(saved.habits)?saved.habits:[];onboardingStep=Math.max(0,Math.min(6,Number(P&&P.onboardingStep)||0))}
+function obPersist(){if(!P)return;P.onboardingDraft=onboardingDraft;P.onboardingStep=onboardingStep;P.lang=uiLang||"fr";sv("rev:profile",P)}
+function obSelect(parent,label,placeholder,options,value,onchange){var wrap=E("label","auth-field"),lab=E("span","auth-field-label",label),sel=document.createElement("select");sel.className="auth-input ob-select";sel.appendChild(new Option(placeholder,""));options.forEach(function(o){sel.appendChild(new Option(o[1],o[0]))});sel.value=value||"";sel.onchange=function(){onchange(sel.value)};wrap.appendChild(lab);wrap.appendChild(sel);parent.appendChild(wrap);return sel}
+function obText(parent,label,placeholder,value,onchange){var wrap=E("label","auth-field"),lab=E("span","auth-field-label",label),input=E("input","auth-input");input.type="text";input.placeholder=placeholder;input.value=value||"";input.maxLength=100;input.oninput=function(){onchange(input.value)};wrap.appendChild(lab);wrap.appendChild(input);parent.appendChild(wrap);return input}
+function obOptions(keys,labels){return keys.map(function(k,i){return[k,labels[i]]})}
+function obButton(parent,label,kind,fn){var b=E("button",kind,label);b.type="button";b.onclick=fn;parent.appendChild(b);return b}
+function obSection(parent,title,desc){parent.appendChild(E("h2","ob-page-title",title));if(desc)parent.appendChild(E("p","ob-page-desc",desc))}
+function obToggleList(parent,items,selected,onChange){var grid=E("div","ob-choice-grid");items.forEach(function(item,i){var b=E("button","ob-choice"+(selected.indexOf(item)>=0?" selected":""));b.type="button";b.setAttribute("aria-pressed",selected.indexOf(item)>=0?"true":"false");b.appendChild(E("span","ob-choice-check",selected.indexOf(item)>=0?"✓":"+"));b.appendChild(E("span",null,item));b.onclick=function(){var next=selected.indexOf(item)>=0?selected.filter(function(x){return x!==item}):selected.concat([item]);onChange(next);obPersist();b.classList.toggle("selected",next.indexOf(item)>=0);b.setAttribute("aria-pressed",next.indexOf(item)>=0?"true":"false");b.firstChild.textContent=next.indexOf(item)>=0?"✓":"+"};grid.appendChild(b)});parent.appendChild(grid)}
+function obRating(parent,question,key){var card=E("div","ob-rating-card"),q=E("div","ob-rating-question",question),hint=E("div","ob-rating-hint",uiLang==="en"?"1 · Very difficult     5 · Very easy":"1 · Très difficile     5 · Très facile"),row=E("div","ob-rating-options");card.appendChild(q);card.appendChild(hint);for(var n=1;n<=5;n++)(function(v){var b=E("button","ob-rating-option"+(onboardingDraft.selfAssessment[key]===v?" selected":""),String(v));b.type="button";b.setAttribute("aria-pressed",onboardingDraft.selfAssessment[key]===v?"true":"false");b.onclick=function(){onboardingDraft.selfAssessment[key]=v;obPersist();Array.prototype.forEach.call(row.children,function(el,i){el.classList.toggle("selected",i+1===v);el.setAttribute("aria-pressed",i+1===v?"true":"false")})};row.appendChild(b)})(n);card.appendChild(row);parent.appendChild(card)}
+function obProgress(parent){var line=E("div","ob-progress-line"),fill=E("div","ob-progress-fill");fill.style.width=((onboardingStep+1)/7*100)+"%";line.appendChild(fill);parent.appendChild(line);var p=E("div","ob-progress-caption",obT("step")+" "+(onboardingStep+1)+" "+obT("of")+" 7");parent.appendChild(p)}
+function studentOnboarding(){if(!P){welcome();return}onboardingScreenActive=true;if(!onboardingDraft)obInit();var intro=P.onboardingComplete===true?obT("editNote"):(onboardingStep===0&&!P.onboardingDraft?.academic?obT("startNote"):obT("resumeNote"));var root=aStart(obT("kicker"),intro);var appShell=root.parentNode;appShell.classList.add("ob-shell");obProgress(root);var panel=E("div","ob-panel");root.appendChild(panel);
+ if(onboardingStep===0){
+  obSection(panel,obT("academicTitle"),obT("academicDesc"));var a=onboardingDraft.academic;
+  var countryKeys=["benin","togo","ci","senegal","ghana","nigeria","cameroon","burkina","niger","mali","guinea","france","drc","other"],countryLabels=["cBenin","cTogo","cCI","cSenegal","cGhana","cNigeria","cCameroon","cBurkina","cNiger","cMali","cGuinea","cFrance","cDRC","cOther"].map(obT);
+  obSelect(panel,obT("country"),obT("countryChoose"),obOptions(countryKeys,countryLabels),a.country,function(v){a.country=v;obPersist();studentOnboarding()});
+  if(a.country==="other")obText(panel,obT("countryOther"),obT("countryOther"),a.countryOther,function(v){a.countryOther=v;obPersist()});
+  var proKeys=["medicine","pharmacy","dentistry","nursing","other"],proLabels=["pMedicine","pPharmacy","pDentistry","pNursing","pOther"].map(obT);
+  obSelect(panel,obT("program"),obT("programChoose"),obOptions(proKeys,proLabels),a.program,function(v){a.program=v;obPersist();studentOnboarding()});
+  if(a.program==="other")obText(panel,obT("programOther"),obT("programOther"),a.programOther,function(v){a.programOther=v;obPersist()});
+  var yKeys=["1","2","3","4","5","6","other"],yLabels=["y1","y2","y3","y4","y5","y6","yOther"].map(obT);
+  obSelect(panel,obT("year"),obT("yearChoose"),obOptions(yKeys,yLabels),a.year,function(v){a.year=v;obPersist();studentOnboarding()});
+  if(a.year==="other")obText(panel,obT("yearOther"),obT("yearOther"),a.yearOther,function(v){a.yearOther=v;obPersist()});
+  var termKeys=["semester","trimester","annual","other"],termLabels=["semester","trimester","annual","otherTerm"].map(obT);
+  obSelect(panel,obT("termType"),obT("termChoose"),obOptions(termKeys,termLabels),a.termType,function(v){a.termType=v;a.period="";obPersist();studentOnboarding()});
+  if(a.termType==="semester")obSelect(panel,obT("period"),obT("periodChoose"),obOptions(["1","2"],[obT("s1"),obT("s2")]),a.period,function(v){a.period=v;obPersist()});
+  if(a.termType==="trimester")obSelect(panel,obT("period"),obT("periodChoose"),obOptions(["1","2","3"],[obT("t1"),obT("t2"),obT("t3")]),a.period,function(v){a.period=v;obPersist()});
+  obText(panel,obT("institution"),obT("institutionPlaceholder"),a.institution,function(v){a.institution=v;obPersist()});
+ }else if(onboardingStep===1){
+  obSection(panel,obT("subjectsTitle"),obT("subjectsDesc"));var note=E("div","ob-info-card");note.appendChild(E("div","ob-info-icon","📚"));note.appendChild(E("b",null,obT("subjectsLater")));note.appendChild(E("p",null,obT("subjectsInfo")));panel.appendChild(note);onboardingDraft.subjectsDeferred=true;obPersist();
+ }else if(onboardingStep===2){
+  obSection(panel,obT("goalsTitle"),obT("goalsDesc"));panel.appendChild(E("div","ob-field-caption",obT("goalsPrompt")));obToggleList(panel,obT("goalOptions"),onboardingDraft.goals.selected,function(v){onboardingDraft.goals.selected=v});var goal=E("div","auth-field"),gl=E("span","auth-field-label",obT("goalNote")),ta=E("textarea","ob-textarea");ta.placeholder=obT("goalPlaceholder");ta.maxLength=350;ta.value=onboardingDraft.goals.note;ta.oninput=function(){onboardingDraft.goals.note=ta.value;obPersist()};goal.appendChild(gl);goal.appendChild(ta);panel.appendChild(goal);
+  obText(panel,obT("rankTarget"),obT("rankPlaceholder"),onboardingDraft.goals.rankTarget,function(v){onboardingDraft.goals.rankTarget=v;obPersist()});
+  obText(panel,obT("averageTarget"),obT("averagePlaceholder"),onboardingDraft.goals.averageTarget,function(v){onboardingDraft.goals.averageTarget=v;obPersist()});
+ }else if(onboardingStep===3){
+  obSection(panel,obT("habitsTitle"),obT("habitsDesc"));panel.appendChild(E("div","ob-field-caption",obT("habitsPrompt")));obToggleList(panel,obT("habitOptions"),onboardingDraft.habits,function(v){onboardingDraft.habits=v});
+ }else if(onboardingStep===4){
+  obSection(panel,obT("selfTitle"),obT("selfDesc"));var rq=obT("ratingQuestions"),rkeys=["understanding","memory","recall","application","consistency"];rq.forEach(function(q,i){obRating(panel,q,rkeys[i])});
+ }else if(onboardingStep===5){
+  obSection(panel,obT("availabilityTitle"),obT("availabilityDesc"));var av=onboardingDraft.availability;
+  obSelect(panel,obT("weeklyHours"),uiLang==="en"?"Choose":"Choisir",obOptions(["lt5","5-10","10-15","15-20","gt20","variable"],obT("hoursOptions")),av.weeklyHours,function(v){av.weeklyHours=v;obPersist()});
+  obSelect(panel,obT("sessionLength"),uiLang==="en"?"Choose":"Choisir",obOptions(["short","medium","long","variable"],obT("sessionOptions")),av.sessionLength,function(v){av.sessionLength=v;obPersist()});
+  obSelect(panel,obT("studyPeriod"),uiLang==="en"?"Choose":"Choisir",obOptions(["morning","afternoon","evening","flexible"],obT("periodOptions")),av.studyPeriod,function(v){av.studyPeriod=v;obPersist()});
+  panel.appendChild(E("div","ob-field-caption",obT("days")));obToggleList(panel,obT("daysOptions"),av.days,function(v){av.days=v});
+ }else{
+  obSection(panel,obT("summaryTitle"),obT("summaryDesc"));var a=onboardingDraft.academic,rows=[[obT("country"),a.country==="other"?a.countryOther:({benin:obT("cBenin"),togo:obT("cTogo"),ci:obT("cCI"),senegal:obT("cSenegal"),ghana:obT("cGhana"),nigeria:obT("cNigeria"),cameroon:obT("cCameroon"),burkina:obT("cBurkina"),niger:obT("cNiger"),mali:obT("cMali"),guinea:obT("cGuinea"),france:obT("cFrance"),drc:obT("cDRC"),other:obT("cOther")})[a.country]||obT("notSet")],[obT("program"),a.program==="other"?a.programOther:({medicine:obT("pMedicine"),pharmacy:obT("pPharmacy"),dentistry:obT("pDentistry"),nursing:obT("pNursing")})[a.program]||obT("notSet")],[obT("year"),a.year==="other"?a.yearOther:(a.year?({1:obT("y1"),2:obT("y2"),3:obT("y3"),4:obT("y4"),5:obT("y5"),6:obT("y6")})[a.year]:obT("notSet"))],[obT("subjectsTitle"),obT("subjectsLater")],[obT("goalsTitle"),[onboardingDraft.goals.selected.join(", "),onboardingDraft.goals.note,onboardingDraft.goals.rankTarget,onboardingDraft.goals.averageTarget].filter(Boolean).join(" · ")||obT("notSet")],[obT("habitsTitle"),onboardingDraft.habits.join(", ")||obT("notSet")]];
+  var rated=Object.keys(onboardingDraft.selfAssessment).filter(function(k){return onboardingDraft.selfAssessment[k]!=null}).length;var av=onboardingDraft.availability;rows.push([obT("selfTitle"),rated? rated+"/5 "+(uiLang==="en"?"ratings":"évaluations") : obT("notSet")]);rows.push([obT("availabilityTitle"),av.weeklyHours||av.sessionLength||av.studyPeriod?[av.weeklyHours, av.sessionLength, av.studyPeriod].filter(Boolean).join(" · "):obT("notSet")]);var list=E("div","ob-summary-list");rows.forEach(function(x){var item=E("div","ob-summary-item"),label=E("span",null,x[0]),value=E("b",null,x[1]||obT("notSet"));item.appendChild(label);item.appendChild(value);list.appendChild(item)});panel.appendChild(list);var diag=E("div","ob-info-card ob-diagnostic");diag.appendChild(E("b",null,obT("diagnosticTitle")));diag.appendChild(E("p",null,obT("diagnosticPending")));panel.appendChild(diag);panel.appendChild(E("div","ob-profile-status",obT("profileStatus")));panel.appendChild(E("p","ob-footnote",obT("finishNote")))
+ }
+ var actions=E("div","ob-actions");if(onboardingStep>0)obButton(actions,obT("back"),"auth-secondary",function(){onboardingStep--;obPersist();studentOnboarding()});
+ if(onboardingStep===6)obButton(actions,obT("finish"),"auth-primary",finishStudentOnboarding);else{
+  var next=obT("next");obButton(actions,next,"auth-primary",function(){if(onboardingStep===0){var a=onboardingDraft.academic;if(!a.country||!a.program||!a.year||(a.country==="other"&&!a.countryOther.trim())||(a.program==="other"&&!a.programOther.trim())||(a.year==="other"&&!a.yearOther.trim())){var m=E("div","auth-message ob-validation",obT("required"));panel.insertBefore(m,panel.firstChild);return}}onboardingStep++;obPersist();studentOnboarding()});
+  if([2,3,4,5].indexOf(onboardingStep)>=0)obButton(actions,obT("skip"),"auth-text-button",function(){onboardingStep++;obPersist();studentOnboarding()});
+ }
+ root.appendChild(actions);
+}
+function finishStudentOnboarding(){if(!P||!onboardingDraft)return;var d=onboardingDraft,a=d.academic;P.firstName=P.firstName||((AU&&AU.displayName||P.nick||"").split(/\\s+/)[0]||"");P.lastName=P.lastName||String(AU&&AU.displayName||"").split(/\\s+/).slice(1).join(" ");P.nick=(String(P.firstName||"")+" "+String(P.lastName||"")).trim()||P.nick;P.academic={country:a.country,countryOther:a.country==="other"?a.countryOther:"",program:a.program,programOther:a.program==="other"?a.programOther:"",year:a.year,yearOther:a.year==="other"?a.yearOther:"",termType:a.termType,period:a.period,institution:a.institution};
+ if(!P.subjectsSetup)P.subjectsSetup={status:"deferred",catalogueStatus:"not_configured",diagnosticStatus:"pending_subject_selection"};P.goals={selected:d.goals.selected.slice(),note:d.goals.note||"",rankTarget:d.goals.rankTarget||"",averageTarget:d.goals.averageTarget||""};P.learningHabits=d.habits.slice();P.selfAssessment={understanding:d.selfAssessment.understanding||null,memory:d.selfAssessment.memory||null,recall:d.selfAssessment.recall||null,application:d.selfAssessment.application||null,consistency:d.selfAssessment.consistency||null,kind:"self_report",recordedAt:Date.now()};P.availability={weeklyHours:d.availability.weeklyHours||"",sessionLength:d.availability.sessionLength||"",studyPeriod:d.availability.studyPeriod||"",days:d.availability.days.slice()};
+ // fil is retained for the legacy group widgets; academic.program is the canonical value.
+ P.fil=a.program==="medicine"?"md":a.program==="pharmacy"?"ph":"other";if(!P.learningProfile)P.learningProfile={status:"baseline_only",baselineSource:"self_report",observedSkills:null,diagnosticStatus:"pending_subject_selection",initialFocus:null};else if(!P.learningProfile.diagnosticStatus)P.learningProfile.diagnosticStatus="pending_subject_selection";P.learningProfile.updatedAt=Date.now();P.onboardingComplete=true;P.onboardingCompletedAt=Date.now();delete P.onboardingDraft;delete P.onboardingStep;P.lang=uiLang||"fr";sv("rev:profile",P);try{localStorage.removeItem("onboarding_pending_uid")}catch(e){}onboardingDraft=null;onboardingStep=0;onboardingScreenActive=false;start();sync()}
 async function connectDb(){
  unsubs.forEach(function(f){try{f()}catch(e){}});unsubs=[];pmU={};pmM={};linkA={};linkB={};links={};
  cdb=db;offlineMode=false;
@@ -304,14 +538,29 @@ async function connectDb(){
   unsubs.push(db.collection("links").where("parent","==",uid).onSnapshot(function(q){linkA={};q.docs.forEach(function(d){linkA[d.id]=d.data()});mergeLinks()},function(){}));unsubs.push(db.collection("links").where("student","==",uid).onSnapshot(function(q){linkB={};q.docs.forEach(function(d){linkB[d.id]=d.data()});mergeLinks()},function(){}));
   if(!window._iv)window._iv=setInterval(function(){try{build()}catch(e){}},60000);
   unsubs.push(db.collection("hall").onSnapshot(function(q){hall={};q.docs.forEach(function(d){hall[d.id]=d.data()});hallOk=true;refresh()},function(){hallOk=false}));
-  if(own){unsubs.push(db.collection("requests").onSnapshot(function(q){reqs={};q.docs.forEach(function(d){reqs[d.id]=d.data()});refresh()},function(){}));unsubs.push(db.collection("activated").onSnapshot(function(q){acts={};q.docs.forEach(function(d){acts[d.id]=1});refresh()},function(){}))}
+  // Les collections historiques requests/activated restent intactes mais ne pilotent plus l’accès.
   unsubs.push(db.collection("msgs").onSnapshot(function(s){raw={};s.docs.forEach(function(d){raw[d.id]=d.data()});build()},function(){st="Messages indisponibles";refresh()}));
  }catch(e){st="Lecture du groupe refusée"}
- await crest();await Promise.race([rolesReady,new Promise(function(r){setTimeout(r,4000)})]);P=ld("rev:profile");if(P){applyAssignedRole();start();sync()}else welcome();
+ await crest();await Promise.race([rolesReady,new Promise(function(r){setTimeout(r,4000)})]);P=ld("rev:profile");
+ var pendingOnboarding=false;try{pendingOnboarding=localStorage.getItem("onboarding_pending_uid")===String(uid)}catch(e){}
+ if(!P){
+  var full=(AU&&AU.displayName)||((AU&&AU.email)?AU.email.split("@")[0]:"Student"),parts=String(full).trim().split(/\s+/),firstName=parts.shift()||"",lastName=parts.join(" ");
+  P={nick:String(full).slice(0,40),firstName:firstName,lastName:lastName,role:roleOf(uid),fil:"ph",ft:{},lang:uiLang||"fr",onboardingComplete:false,onboardingStep:0,onboardingDraft:{}};
+ }else{
+  applyAssignedRole();if(!P.lang)P.lang=uiLang||"fr";
+  // Les anciens profils conservent leur accès. Les nouvelles inscriptions repérées
+  // avant vérification e-mail démarrent le parcours même si un profil minimal existe.
+  if(typeof P.onboardingComplete!=="boolean")P.onboardingComplete=!pendingOnboarding;
+  if(pendingOnboarding)P.onboardingComplete=false;
+  if(!P.onboardingDraft)P.onboardingDraft={};
+ }
+ sv("rev:profile",P);
+ if(!localStorage.getItem("rev:lang")&&stats[uid]&&stats[uid].lang){setLanguage(stats[uid].lang)}else if(P.lang){setLanguage(P.lang)}
+ if(P.onboardingComplete===false&&P.role!=="removed")studentOnboarding();else start();sync();
 }
 function refresh(){nav();try{annNotify()}catch(e){}try{champPaint()}catch(e){}try{crown()}catch(e){}if(tab=="team")team();else if(tab=="msgs")($("#clist")?chatPaint():msgs());else if(tab=="crea"){var ae2=document.activeElement;if(!(ae2&&ae2.tagName=="TEXTAREA"))crea()}else if(tab=="today")banner();else if(tab=="me"){var ae=document.activeElement;if(own&&!(ae&&/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)))me();else stline()}}
 var COL=["#e5484d","#3b82f6","#14b8a6","#f59e0b","#8b5cf6","#65a30d","#f97316","#ec4899"],TIMES=["06h15 – 08h15","08h30 – 10h30","10h45 – 12h45","14h00 – 16h00","16h15 – 18h15","19h00 – 21h00","21h15 – 23h15"];
-var CM=["Biochimie","Biophysique","Physiologie humaine","Anatomie humaine","Psychologie médicale","Sémiologie médicale"];var DEFS={ph:CM.concat(["Chimie analytique","Chimie organique","Botanique"]),md:CM.concat(["Sémiologie chirurgicale","Anthropologie"])};
+var CM=["Biochimie","Biophysique","Physiologie humaine","Anatomie humaine","Psychologie médicale","Sémiologie médicale"];var DEFS={ph:CM.concat(["Chimie analytique","Chimie organique","Botanique"]),md:CM.concat(["Sémiologie chirurgicale","Anthropologie"]),other:[]};
 function cyc(d){return mod(dayIdx(d),4)}
 function onDay(s,d){return !s[5]||String(s[5]).indexOf(String(cyc(d)))>=0}
 function ACT(){return SUBJ.filter(function(s){return onDay(s,cur)})}
@@ -371,25 +620,22 @@ function guide(){var o=$("#det");o.hidden=false;o.innerHTML="";var bk=E("button"
  ["📈 Progression du groupe","Tu vois le pourcentage réalisé par chaque participant dans chacune de ses matières, jour après jour. Ouvre un profil pour consulter les 14 derniers jours. Les anciennes journées sans détail matière sont signalées au lieu d’être estimées."],
  ["📚 Matières","Onglet Matières : renomme, ajoute ou retire des matières. Garde le nom de départ des matières communes pour la Ligue commune."],
  ["💬 Messages","Trois espaces distincts. 💬 Groupe : discussion publique visible par tous les membres. 📢 Annonces : messages officiels du créateur (Info, Important, Urgent), avec pastille de nouveauté ; seul le créateur publie. 🔒 Famille : conversation privée entre un étudiant et son parent. Le parent envoie une demande, l’étudiant l’accepte ; ensuite seuls eux deux peuvent lire les messages."],
- ["👥 Les rôles","Le créateur attribue le rôle Étudiant, Ami ou Parent. Un nouvel inscrit n’accède à rien tant que le créateur ne lui a pas envoyé son code de confirmation. Le statut de créateur ne peut pas être choisi dans le profil."],
+ ["👥 Les rôles","La création du compte et l’accès à l’espace personnel sont libres après vérification de l’adresse e-mail. Les rôles Étudiant, Ami ou Parent sont des rôles du groupe et restent gérés séparément. Le statut de créateur ne peut pas être choisi dans le profil."],
  ["👑 Champion du jour","Chaque nuit, le meilleur score de la veille (60 % minimum) est couronné. Son nom et sa filière restent affichés en haut de toutes les pages jusqu’au lendemain. Le Mur d’honneur (onglet Équipe) garde l’historique par mois. Tu peux choisir de ne pas y apparaître dans l’onglet Profil."],
  ["🔒 Confidentialité","Partagé avec le groupe : pseudo, filière, score et progression par matière avec les tâches cochées. Sommeil, eau, rituels, état du jour, erreurs et notes du soir restent privés (appareil et espace personnel, jamais visibles du groupe) ; les codes secrets restent uniquement sur ton appareil. Les règles de sécurité du serveur empêchent les non-membres de lire ces données."]];
  S.forEach(function(x){var c=E("div","card2"),d=E("div","sub",x[1]);c.appendChild(E("b",null,x[0]));d.style.textAlign="left";d.style.whiteSpace="pre-line";d.style.marginTop="6px";c.appendChild(d);o.appendChild(c)})}
-function welcome(){return welcome2()}
+function welcome(){if(!AU){if(!uiLang)aLanguage();else aWelcome();return}return welcome2()}
 function paintId(el){el.innerHTML="";if(!db||!uid){el.appendChild(E("div","sub","Aucun compte reconnu pour le moment."));return}
  var av=E("div","av","?"),t=E("div"),em=E("small",null,"Lecture de l’adresse…");t.appendChild(E("b",null,"Compte reconnu ✔"));t.appendChild(em);
- if(own)t.appendChild(E("small",null,"👑 Créateur de l’application"));else if(P)t.appendChild(E("small",null,P.role=="pending"?"⏳ En attente de validation du créateur":(ROLE[P.role]?"✅ "+ROLE[P.role]:"")));
+ if(own)t.appendChild(E("small",null,"👑 Créateur de l’application"));else if(P)t.appendChild(E("small",null,ROLE[P.role]?"✅ "+ROLE[P.role]:"✅ Étudiant(e)"));
  el.appendChild(av);el.appendChild(t);
  if(userApi&&userApi.me)userApi.me().then(function(v){em.textContent=v.email||"Adresse masquée";av.textContent=((v.name||v.email||"?")[0]||"?").toUpperCase()}).catch(function(){em.textContent=""})}
 async function fillEmails(a){var els=a.querySelectorAll(".em"),ids=[];els.forEach(function(e){ids.push(e.dataset.id)});if(!ids.length||!userApi||!userApi.profiles)return;
  try{var ps=await userApi.profiles(ids);els.forEach(function(e){var p=ps[e.dataset.id];e.textContent="✉️ "+((p&&p.email)||"adresse non communiquée")})}catch(er){}}
-function welcome2(){if(!AU){aAuth();return}var o=aStart("Suivi de révisions","Pharmacie & médecine · révise, mesure-toi, progresse ensemble"),steps=E("div","steps");
- [["1","Compte Gmail confirmé",1],["2","Accès validé par le créateur",1],["3","Ton profil de participant",0]].forEach(function(x){var s2=E("div","step"+(x[2]?" ok":""));s2.appendChild(E("i",null,x[2]?"✓":x[0]));s2.appendChild(E("span",null,x[1]));steps.appendChild(s2)});o.appendChild(steps);
- var idc=E("div","idc");o.appendChild(idc);paintId(idc);
- var c=E("button","go","Créer mon profil de participant");c.onclick=function(){onboard(1)};o.appendChild(c);aOut(o)}
+function welcome2(){if(!AU){welcome();return}if(!P){var nm=AU.displayName||((AU.email||"").split("@")[0]||"Student"),pp=String(nm).trim().split(/\s+/);P={nick:String(nm).slice(0,40),firstName:pp.shift()||"",lastName:pp.join(" "),role:roleOf(AU.uid),fil:"ph",ft:{},lang:uiLang||"fr"};sv("rev:profile",P)}start()}
 async function logout(){
  if(!(await ask("Effacer le profil et les données locales de cette application sur cet appareil ? Tu seras aussi déconnecté de ton compte.")))return;
- clearTimeout(ctm);unsubs.forEach(function(f){try{f()}catch(e){}});unsubs=[];try{var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf("rev:")==0)ks.push(k)}ks.forEach(function(k){localStorage.removeItem(k)});localStorage.removeItem("study_revision_account_uid")}catch(e){}
+ clearTimeout(ctm);unsubs.forEach(function(f){try{f()}catch(e){}});unsubs=[];try{var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf("rev:")==0&&k!=="rev:lang")ks.push(k)}ks.forEach(function(k){localStorage.removeItem(k)});localStorage.removeItem("study_revision_account_uid")}catch(e){}
  try{if(userApi&&typeof userApi.signOut==="function")await userApi.signOut()}catch(e){}
  mem={};cdb=null;dy={};P=null;offlineMode=false;uid=null;db=null;own=false;userApi=null;stats={};roles={};raw={};cheers=[];$("#app").innerHTML="";$("#tabs").innerHTML="";$("#det").hidden=true;gate()
 }
@@ -418,13 +664,32 @@ function rstreak(){var n=0,i,d,o;for(i=0;i<60;i++){d=new Date();d.setDate(d.getD
 // ---------- navigation ----------
 function allowedTabs(){
  if(!P)return [];
- if(P.role=="pending"||P.role=="removed")return [["me","Mon accès"]];
+ if(P.role=="removed")return [["me","Mon accès"]];
  if(P.role=="parent")return [["team","Progression"],["msgs","Messages"],["me","Profil"]];
  var base=[["today","Aujourd’hui"],["team","Équipe"],["msgs","Messages"],["subj","Matières"],["me","Profil"]];if(own&&db)base.splice(4,0,["crea","Créateur"]);return base;
 }
-function nav(){var t=$("#tabs"),L=allowedTabs();t.innerHTML="";if(!P)return;L.forEach(function(x){var b=E("button",tab==x[0]?"on":"",x[1]);b.onclick=function(){go(x[0])};
-  if(x[0]=="msgs"){var n=unread();if(n){b.appendChild(E("i",null,String(n)))}}
-  if(x[0]=="me"&&own){var pc=Object.keys(stats).filter(function(i){return i!=uid&&roleOf(i)=="pending"}).length;if(pc)b.appendChild(E("i",null,String(pc)))}t.appendChild(b)})}
+function nav(){
+ var t=$("#tabs"),L=allowedTabs();t.innerHTML="";if(!P)return;
+ var meta={
+  today:{label:"Accueil",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg> '},
+  team:{label:P.role=="parent"?"Progrès":"Équipe",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>'},
+  msgs:{label:"Messages",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></svg>'},
+  subj:{label:"Cours",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14M3 18V4a1 1 0 0 1 1-1h5a3 3 0 0 1 3 3 3 3 0 0 1 3-3h5a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-5a3 3 0 0 0-3 2 3 3 0 0 0-3-2H4a1 1 0 0 1-1-1z"/></svg>'},
+  crea:{label:"Créateur",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>'},
+  me:{label:P.role=="removed"?"Accès":"Profil",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>'}
+ };
+ L.forEach(function(x){
+  var m=meta[x[0]]||{label:x[1],icon:''},b=E("button",tab==x[0]?"on":"");
+  b.type="button";b.title=x[1];b.setAttribute("aria-label",x[1]);
+  if(tab==x[0])b.setAttribute("aria-current","page");
+  var ic=E("span","tab-icon");ic.setAttribute("aria-hidden","true");ic.innerHTML=m.icon;
+  var lb=E("span","tab-label",m.label);b.appendChild(ic);b.appendChild(lb);
+  b.onclick=function(){go(x[0])};
+  if(x[0]==="msgs"){var n=unread();if(n){var mb=E("span","tab-badge",String(n));mb.setAttribute("aria-label",n+" messages non lus");b.appendChild(mb)}}
+  if(x[0]==="me"&&own){var pc=Object.keys(stats).filter(function(i){return i!==uid&&roleOf(i)==="pending"}).length;if(pc){var pb=E("span","tab-badge",String(pc));pb.setAttribute("aria-label",pc+" demandes en attente");b.appendChild(pb)}}
+  t.appendChild(b)
+ })
+}
 function unread(){var s=ld("rev:seen")||0;return cheers.filter(function(c){return (c.to==uid||(c.to=="all"&&c.from!=uid))&&c.ts>s}).length+pmUnread()}
 function go(x){var ok=allowedTabs().some(function(t){return t[0]==x});if(!ok)x="me";tab=x;$("#det").hidden=true;nav();({today:today,team:team,msgs:msgs,subj:subj,me:me,crea:crea})[x]()}
 function stline(){var e=$("#stl");if(e)e.textContent=st}
@@ -514,7 +779,7 @@ function team(){var a=$("#app");a.innerHTML="";a.appendChild(E("div","page-kicke
  var tk=key(new Date());if(scope=="duel"){duel(a,tk);return}if(scope=="xp"){xpView(a);return}if(scope=="hof"){hofView(a);return}if(scope=="com")a.appendChild(E("div","sub","Matières communes seulement : biochimie, biophysique, physiologie, anatomie, psychologie médicale, sémiologie médicale (24 tâches max par jour)."));
  var ids=Object.keys(stats).filter(function(i){return (roleOf(i)=="student"||roleOf(i)=="friend")&&stats[i].nick&&(scope!="fil"||!P.fil||(stats[i].fil||"ph")==P.fil)});
  var rows=ids.map(function(i){var dm=stats[i].days||{};return{id:i,m:stats[i],dm:dm,p:val(dm,tk)}}).sort(function(x,y){return y.p-x.p});
- if(!rows.length)a.appendChild(E("div","defi","Personne n’est encore dans le groupe. Envoie-leur le lien de l’application : tu valides chaque inscription dans l’Espace créateur."));
+ if(!rows.length)a.appendChild(E("div","defi","Personne n’est encore dans le groupe. Les étudiants peuvent créer leur compte librement."));
  var max=scope=="com"?(mode=="day"?24:168):(mode=="day"?100:700);
  rows.forEach(function(r,i){var w=E("div","rowt"+(r.id==uid?" me":"")),e=r.dm[tk],g=E("div","grow");w.appendChild(E("div","rk",["🥇","🥈","🥉"][i]||String(i+1)));
   g.appendChild(E("b",null,r.m.nick+(r.id==uid?" (moi)":"")));var bd=badges(r.dm);g.appendChild(E("div","sub",(bd.join(" · "))||"pas encore de données aujourd’hui"));g.firstChild.nextSibling.style.textAlign="left";
@@ -599,7 +864,7 @@ function chatPaint(){var L=$("#clist");if(!L)return;var st0=L.scrollTop;L.innerH
  if(!M.length)L.appendChild(E("div","defi","Aucun message. Écris le premier !"));
  M.forEach(function(c){var dd=new Date(c.ts).toDateString();if(dd!=last){last=dd;L.appendChild(E("div","dsep",lbl(c.day)))}bubble(L,c,true)});
  L.scrollTop=L.scrollHeight>st0?L.scrollHeight:st0;sv("rev:seen",Date.now());markGroupSeen();nav()}
-var APP_V="v7 · 2 déc. 2026";
+var APP_V="v9 · Profil étudiant personnalisé";
 var links={},linkA={},linkB={},pmM={},pmU={},famPid=null,drafts={},srch="";
 function lid(p1,s1){return p1+"_"+s1}
 function nickOf(u){return (stats[u]&&stats[u].nick)||"?"}
@@ -663,7 +928,7 @@ function msgs(){var a=$("#app");a.innerHTML="";a.appendChild(E("h1",null,"Messag
 var hall={},hallOk=false,crowning=0,CH_MIN=60,celeSig="";
 function dAgo(n){var d=new Date();d.setDate(d.getDate()-n);return key(d)}
 function dts(k){var q=k.split("-");return Date.UTC(+q[0],+q[1]-1,+q[2])/864e5}
-function filL(f){return f=="md"?"Médecine":"Pharmacie"}
+function filL(f){return f=="md"?"Médecine":f=="ph"?"Pharmacie":"Autre filière"}
 function champOf(day){var best=-1,W=[];Object.keys(stats).forEach(function(id){var r=roleOf(id);if(r!="student"&&r!="friend")return;var s2=stats[id];if(!s2||!s2.nick||s2.nohof)return;var e=s2.days&&s2.days[day],pp=e&&typeof e.p=="number"?Math.round(e.p):0;if(pp<CH_MIN)return;if(pp>best){best=pp;W=[]}if(pp==best)W.push({id:id,n:s2.nick,f:s2.fil||"ph",p:pp})});return W.length?{day:day,p:best,w:W}:null}
 function dayChamp(day){return hall[day]||champOf(day)}
 function has(c,id){return !!c&&c.w.some(function(x){return x.id==id})}
@@ -701,22 +966,19 @@ function hofView(a){var all={},i;Object.keys(hall).forEach(function(k){all[k]=ha
 function wk(id){var dm=(stats[id]&&stats[id].days)||{},s=0,i,d,e,gap=null;for(i=0;i<7;i++){d=new Date();d.setDate(d.getDate()-i);e=dm[key(d)];s+=e&&e.p?e.p:0}
  for(i=0;i<14;i++){d=new Date();d.setDate(d.getDate()-i);e=dm[key(d)];if(e&&e.p>0){gap=i;break}}
  var t=dm[key(new Date())];return {avg:Math.round(s/7),today:t&&t.p?Math.round(t.p):0,gap:gap}}
-function genCode(){var A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",b=new Uint32Array(8),c="",i;crypto.getRandomValues(b);for(i=0;i<8;i++)c+=A[b[i]%A.length];return c}
-async function setRole(id,ro){try{if(ro=="removed"){await db.doc("requests/"+id).delete();delete reqs[id]}else{var cd=genCode();await db.doc("roles/"+id).set({role:ro,assignedAt:Date.now(),assignedBy:uid});await db.doc("codes/"+id).set({code:cd,exp:Date.now()+7*864e5});roles[id]={role:ro};var tx="Code pour "+((reqs[id]&&reqs[id].email)||"ce compte")+" : "+cd+"\n\nValable 7 jours, à usage unique. Envoie-le-lui toi-même (WhatsApp, SMS…).";try{await navigator.clipboard.writeText(cd);tx+="\n\n(Le code est copié.)"}catch(e){}alert(tx)}}catch(e){alert("Échec : "+(e&&e.message||"erreur"))}crea()}
+async function setRole(id,ro){try{var next=ro==="removed"?{role:"removed",assignedAt:Date.now(),assignedBy:uid}:{role:ro,assignedAt:Date.now(),assignedBy:uid};await db.doc("roles/"+id).set(next);roles[id]=next;if(ro==="removed"){try{await db.doc("requests/"+id).delete()}catch(e){}}alert(ro==="removed"?"Accès au groupe retiré.":"Rôle du groupe mis à jour.")}catch(e){alert("Échec : "+(e&&e.message||"erreur"))}crea()}
 async function exportCsv(){var L=["pseudo;rôle;date;pourcentage"];Object.keys(stats).forEach(function(id){var dm=stats[id].days||{};Object.keys(dm).sort().forEach(function(k){if(dm[k]&&dm[k].p!=null)L.push([(stats[id].nick||"?").replace(/;/g," "),ROLE[roleOf(id)]||"",k,Math.round(dm[k].p)].join(";"))})});
  try{var u=URL.createObjectURL(new Blob(["\ufeff"+L.join("\n")],{type:"text/csv"})),a=document.createElement("a");a.href=u;a.download="suivi-groupe.csv";document.body.appendChild(a);a.click();a.remove()}catch(e){alert("Export non effectué.")}}
 function crea(){var a=$("#app");a.innerHTML="";a.appendChild(E("h1",null,"Espace créateur"));
  if(!own||!db){a.appendChild(E("div","defi","Réservé au créateur."));return}
- var ids=Object.keys(stats).filter(function(i){return i!=uid}),pend=Object.keys(reqs).filter(function(i){return i!=uid&&!acts[i]});
- a.appendChild(E("div","sec","Demandes en attente ("+pend.length+")"));
- if(!pend.length)a.appendChild(E("div","defi","Aucune demande."));
- pend.forEach(function(id){var c=E("div","card2");c.appendChild(E("b",null,(reqs[id]&&reqs[id].email)||"?"));c.appendChild(E("small",null,roles[id]&&roles[id].role?"Code déjà généré · rôle "+(ROLE[roles[id].role]||"")+" · re-clique pour un nouveau code":"Nouvelle demande"));var r=E("div","react");ASSIGNABLE_ROLES.forEach(function(ro){var b=E("button",null,ROLE[ro]);b.onclick=function(){setRole(id,ro)};r.appendChild(b)});var rf=E("button",null,"Refuser");rf.onclick=function(){setRole(id,"removed")};r.appendChild(rf);c.appendChild(r);a.appendChild(c)});
+ var ids=Object.keys(stats).filter(function(i){return i!=uid});
+ a.appendChild(E("div","defi","Les étudiants peuvent créer leur compte librement. Cette page sert uniquement à gérer les rôles et les signalements du groupe."));
  var RP=[];Object.keys(raw).forEach(function(u){((raw[u]&&raw[u].rep)||[]).forEach(function(q){RP.push({by:u,q:q})})});
  a.appendChild(E("div","sec","🚩 Signalements ("+RP.length+")"));if(!RP.length)a.appendChild(E("div","defi","Aucun signalement."));
  RP.sort(function(x,y){return y.q.ts-x.q.ts}).forEach(function(z){var m=cheers.filter(function(c){return c.id==z.q.id})[0],k=E("div","card2");k.appendChild(E("b",null,"Signalé par "+((stats[z.by]&&stats[z.by].nick)||"?")));k.appendChild(E("div","sub","Motif : "+z.q.w));k.appendChild(E("div",null,m?"Message de "+m.nick+" : « "+(m.del?"supprimé":m.text)+" »":"Message expiré ou supprimé."));if(m&&!m.del){var mb=E("button","btn","🗑 Supprimer le message");mb.style.marginTop="6px";mb.onclick=function(){modDel(m)};k.appendChild(mb)}a.appendChild(k)});
  a.appendChild(E("div","sec","Suivi des membres (7 derniers jours)"));
  var M=ids.filter(function(i){var r=roleOf(i);return r=="student"||r=="friend"}).map(function(i){return {id:i,w:wk(i)}}).sort(function(x,y){return y.w.avg-x.w.avg});
- if(!M.length)a.appendChild(E("div","defi","Aucun étudiant approuvé pour l’instant."));
+ if(!M.length)a.appendChild(E("div","defi","Aucun membre dans le groupe pour le moment."));
  M.forEach(function(m,i){var c=E("div","card2"),r=E("div","row");r.appendChild(E("b",null,["🥇","🥈","🥉"][i]||(i+1)+"."));r.firstChild.textContent+=" "+(stats[m.id].nick||"?");r.appendChild(E("span",null,m.w.avg+" % · auj. "+m.w.today+" %"));c.appendChild(r);
   var bar=E("div","bar");var f=E("i");f.style.width=Math.min(100,m.w.avg)+"%";bar.appendChild(f);c.appendChild(bar);var em2=E("small","em","✉️ …");em2.dataset.id=m.id;c.appendChild(em2);
   if(m.w.gap===null)c.appendChild(E("small",null,"⚠️ Aucune activité depuis 14 jours"));else if(m.w.gap>=2)c.appendChild(E("small",null,"⚠️ Inactif depuis "+m.w.gap+" jours"));a.appendChild(c)});
@@ -727,22 +989,16 @@ function crea(){var a=$("#app");a.innerHTML="";a.appendChild(E("h1",null,"Espace
 function me(){var a=$("#app");a.innerHTML="";a.appendChild(E("h1",null,"Moi"));var ic=E("div","idc");paintId(ic);a.appendChild(ic);if(P&&P.role!="parent"){var hb=E("button","btn",P.nohof?"🏛️ Mur d’honneur : masqué (touche pour afficher)":"🏛️ Mur d’honneur : visible (touche pour masquer)");hb.style.marginBottom="10px";hb.onclick=function(){P.nohof=!P.nohof;sv("rev:profile",P);doPush();me()};a.appendChild(hb)}a.appendChild(E("div","sub","Version de l’application : "+APP_V));
  if(offlineMode)a.appendChild(E("div","defi","Mode solo actif : tes données restent sur cet appareil. Connexion, classement et progression des autres participants sont désactivés."));
  var gb=E("button","btn pri","❓ Guide d’utilisation");gb.style.marginBottom="10px";gb.onclick=guide;a.appendChild(gb);var lo=E("button","btn","🚪 Me déconnecter de cet appareil");lo.style.marginBottom="10px";lo.onclick=logout;a.appendChild(lo);var c=E("div","card2");c.innerHTML="<b>Mon profil</b>";var nk=E("input");nk.value=P.nick;nk.maxLength=20;nk.style.margin="8px 0";c.appendChild(nk);
- var roleBox=E("div","defi");roleBox.textContent="Rôle attribué par le créateur : "+(ROLE[P.role]||"En attente");roleBox.style.margin="8px 0";c.appendChild(roleBox);
- if(P.role!="parent"&&P.role!="pending"){var fs=E("div","seg");[["ph","💊 Pharmacie"],["md","🩺 Médecine"]].forEach(function(x){var b=E("button",(P.fil||"ph")==x[0]?"on":"",x[1]);b.onclick=function(){P.fil=x[0];sv("rev:profile",P);sync();me()};fs.appendChild(b)});c.appendChild(fs)}
+ var roleBox=E("div","defi");roleBox.textContent="Rôle de ton espace : "+(ROLE[P.role]||"Étudiant(e)");roleBox.style.margin="8px 0";c.appendChild(roleBox);
+ if(P.academic){var ac=E("div","ob-profile-card"),title=E("b",null,uiLang==="en"?"My academic profile":"Mon profil d’étude"),desc=E("div","sub",obAcademicValue(P.academic));ac.appendChild(title);ac.appendChild(desc);var edit=E("button","btn pri",uiLang==="en"?"Edit my study profile":"Modifier mon profil d’étude");edit.onclick=function(){obInit();onboardingStep=0;obPersist();studentOnboarding()};ac.appendChild(edit);c.appendChild(ac)}
+ if(!P.academic&&P.role!="parent"&&P.role!="pending"){var fs=E("div","seg");[["ph","💊 Pharmacie"],["md","🩺 Médecine"]].forEach(function(x){var b=E("button",(P.fil||"ph")==x[0]?"on":"",x[1]);b.onclick=function(){P.fil=x[0];sv("rev:profile",P);sync();me()};fs.appendChild(b)});c.appendChild(fs)}
  var sb=E("button","btn pri","Enregistrer mon pseudo");sb.onclick=function(){if(nk.value.trim()){P.nick=nk.value.trim();sv("rev:profile",P);sync();sb.textContent="Enregistré ✓"}};c.appendChild(sb);a.appendChild(c);
  if(P.role=="removed")a.appendChild(E("div","defi","Le créateur a retiré ton accès au groupe : tes données de groupe ont été supprimées et ta progression n’est plus partagée. Pour revenir, demande-lui de te réadmettre."));
- if(P.role=="pending"){a.appendChild(E("div","defi","Ton compte est créé, mais ton accès au groupe attend l’approbation du créateur. Tu pourras consulter les progressions après attribution de ton rôle."))}
  if(P.role=="student"||P.role=="friend"){var dm=(stats[uid]&&stats[uid].days)||{},bd=badges(dm);a.appendChild(E("div","sec","Mes badges"));a.appendChild(E("div","bdg",bd.length?bd.join("   "):"Pas encore de badge : 🔥 série de 3 jours, 🌅 réveil avant 06h00 quatre jours, 💯 journée parfaite, 😴 6 h de sommeil quatre jours, 🏃 sport matinal quatre jours"))}
  if(false){var cc=E("div","card2");cc.innerHTML="<b>🔒 Code secret famille</b>";cc.appendChild(E("div","sub","Choisis un code (8 caractères minimum) et donne-le seulement à tes parents. Il chiffre leurs messages : ni tes amis ni l’administrateur ne peuvent les lire. Garde-le : il n’est pas récupérable."));var ci=E("input");ci.value=ld("rev:code")||"";ci.placeholder="Ton code secret";ci.style.margin="8px 0";cc.appendChild(ci);var cb=E("button","btn pri","Enregistrer le code");cb.onclick=async function(){var v=ci.value.trim();if(v.length<8){alert("8 caractères minimum.");return}sv("rev:code",v);P.ck=await seal(uid,"ok");sv("rev:profile",P);sync();cb.textContent="Code enregistré ✓"};cc.appendChild(cb);a.appendChild(cc)}
  if(P.role=="student"||P.role=="friend"){var ft=E("div","card2");ft.appendChild(E("b",null,"⚙️ Mes options"));var tg=E("div","tasks");[["rit","🏃🙏 Rituels sport et prière"],["cls","🏆 Classement et duel"]].forEach(function(x){var on=!P.ft||P.ft[x[0]]!==0,l=E("label","t"+(on?" on":"")),i=document.createElement("input");i.type="checkbox";i.checked=on;i.onchange=function(){P.ft=P.ft||{};P.ft[x[0]]=i.checked?1:0;sv("rev:profile",P);nav();l.classList.toggle("on",i.checked)};l.appendChild(i);l.appendChild(document.createTextNode(x[1]));tg.appendChild(l)});ft.appendChild(tg);a.appendChild(ft)}
  if(own){
-  var ad=E("div","card2");ad.appendChild(E("b",null,"👑 Espace créateur"));ad.appendChild(E("div","sub","Valide les nouveaux comptes et attribue les rôles. Ton compte est le compte créateur."));
-  var gi=E("button","btn","🔑 Générer un code d’invitation");gi.style.display="none";gi.onclick=async function(){if(!db||!own)return;if(!(await ask("Générer un nouveau code ? L’ancien cessera de fonctionner pour les nouvelles inscriptions.")))return;
-   var al="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",ra=new Uint32Array(10);crypto.getRandomValues(ra);var cd="";for(var q=0;q<10;q++)cd+=al[ra[q]%al.length];
-   var sa=Array.from(crypto.getRandomValues(new Uint8Array(12))).map(function(x){return x.toString(16).padStart(2,"0")}).join("");
-   try{await db.doc("invite/current").set({salt:sa,h:await invh(cd,sa),at:Date.now()});alert("Code d’invitation : "+cd+"\n\nCommunique-le aux participants. Il ne pourra pas être réaffiché : génère-en un nouveau si besoin. Les personnes déjà inscrites ne sont pas affectées.")}catch(e){alert("Impossible d’enregistrer le code. Réessaie.")}};
-  var di=E("button","btn","⛔ Désactiver le code");di.onclick=async function(){if(!db||!own)return;if(!(await ask("Désactiver le code ? Les inscriptions ne demanderont plus de code.")))return;try{await db.doc("invite/current").delete();alert("Code désactivé.")}catch(e){alert("Impossible de désactiver le code. Réessaie.")}};
-  ad.appendChild(gi);ad.appendChild(di);
+  var ad=E("div","card2");ad.appendChild(E("b",null,"👑 Espace créateur"));ad.appendChild(E("div","sub","Les comptes sont créés librement. Tu peux gérer les rôles des membres du groupe."));
   var idset={};Object.keys(stats).concat(Object.keys(roles)).forEach(function(i){idset[i]=1});var memberIds=Object.keys(idset).filter(function(i){return i!=uid}).sort(function(x,y){return ((stats[x]||{}).nick||"").localeCompare((stats[y]||{}).nick||"")});
   if(!memberIds.length)ad.appendChild(E("div","sub","Aucun autre compte dans le groupe pour le moment."));
   memberIds.forEach(function(id){var m=stats[id]||{},r=E("div","admin-member"),info=E("div"),name=E("b",null,m.nick||(roleOf(id)=="removed"?"Membre retiré":"Membre sans pseudo"));info.appendChild(name);info.appendChild(E("div","sub",roleOf(id)=="pending"?"En attente de validation":"Rôle : "+ROLE[roleOf(id)]));r.appendChild(info);
@@ -751,28 +1007,24 @@ function me(){var a=$("#app");a.innerHTML="";a.appendChild(E("h1",null,"Moi"));v
   });
   a.appendChild(ad)
  }
- a.appendChild(E("div","sec",own?"Invitations et accès":"Fonctionnement du groupe"));
- a.appendChild(E("div","defi",own?"1. Envoie le lien de l’application à la personne.\n2. Elle crée son compte (Gmail + mot de passe) et confirme son e-mail.\n3. Sa demande apparaît dans ton Espace créateur : appuie sur Étudiant, Ami ou Parent. Un code à 8 caractères est généré.\n4. Envoie-lui ce code toi-même (valable 7 jours, à usage unique). Elle l’entre, puis crée son profil.\n5. Pour retirer quelqu’un, utilise le bouton Retirer ci-dessus : son accès est coupé immédiatement.":"Le groupe voit ton pseudo, ta filière, ton score et tes progrès par matière. Tes données de sommeil, d’eau, de rituels, d’état et tes notes personnelles restent privées sur cet appareil. Le rôle est attribué par le créateur." )).style.whiteSpace="pre-line";
+ a.appendChild(E("div","sec",own?"Accès et rôles du groupe":"Fonctionnement du groupe"));
+ a.appendChild(E("div","defi",own?"Les étudiants créent leur compte sans approbation. Les rôles Étudiant, Ami et Parent restent gérés séparément pour les fonctions du groupe. Pour retirer un membre du groupe, utilise le bouton Retirer.":"Le groupe voit ton pseudo, ta filière, ton score et tes progrès par matière. Tes données de sommeil, d’eau, de rituels, d’état et tes notes personnelles restent privées sur cet appareil. Le rôle est attribué par le créateur." )).style.whiteSpace="pre-line";
  var s=E("div","st",st);s.id="stl";a.appendChild(s)}
 // ---------- démarrage ----------
 function start(){
- if(!P){welcome();return}$("#ob").hidden=true;initS();nav();
- if(P.role=="pending"||P.role=="removed"){tab="me";nav();me();return}
+ if(!P){welcome();return}if(P.lang){setLanguage(P.lang)}
+ if(P.onboardingComplete===false&&P.role!=="removed"){studentOnboarding();return}
+ $("#ob").hidden=true;initS();nav();
+ if(P.role=="removed"){tab="me";nav();me();return}
  if(!ld("rev:guide")){sv("rev:guide",1);setTimeout(guide,400)}
  go(P.role=="parent"?"team":"today")
 }
-async function invh(code,salt){var k=await crypto.subtle.importKey("raw",new TextEncoder().encode(code),"PBKDF2",false,["deriveBits"]);var b=await crypto.subtle.deriveBits({name:"PBKDF2",salt:new TextEncoder().encode(salt),iterations:150000,hash:"SHA-256"},k,256);return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}
 function onboard(skip){
- if(!skip){welcome();return}
- if(!offlineMode&&(!db||!uid)){welcome();return}
- var o=$("#ob");o.hidden=false;o.innerHTML="";o.appendChild(E("h1",null,"Créer mon profil"));o.appendChild(E("div","sub",offlineMode?"Profil local, visible uniquement sur cet appareil.":"Ton rôle sera attribué par le créateur après inscription."));
- var nk=E("input");nk.placeholder="Ton pseudo (ex. : Fatou)";nk.maxLength=20;nk.style.margin="14px auto 8px";nk.style.display="block";o.appendChild(nk);
- var fil="ph",fg=E("div","seg");[ ["ph","💊 Pharmacie"],["md","🩺 Médecine"]].forEach(function(x){var b=E("button",x[0]==fil?"on":"",x[1]);b.onclick=function(){fil=x[0];[].forEach.call(fg.children,function(y){y.className=""});b.className="on"};fg.appendChild(b)});o.appendChild(E("div","sub","Ta filière"));o.appendChild(fg);
- var inc=null;if(!offlineMode&&!own){inc=E("input");inc.placeholder="Code d’invitation (donné par le créateur)";inc.maxLength=24;inc.autocomplete="off";inc.style.margin="10px auto";inc.style.display="block";o.appendChild(inc)}
-  var g=E("button","go","Enregistrer mon profil");g.onclick=async function(){var n=nk.value.trim();if(n.length<2){nk.focus();alert("Entre un pseudo d’au moins 2 caractères.");return}
-   if(inc){var iv2=null;try{var ivd=await db.doc("invite/current").get();iv2=ivd.exists?ivd.data():null}catch(e){alert("Impossible de vérifier le code d’invitation pour le moment. Réessaie.");return}
-    if(iv2){var okc=false;try{okc=(await invh(inc.value.trim().toUpperCase(),iv2.salt))===iv2.h}catch(e){}if(!okc){alert("Code d’invitation incorrect ou manquant.");inc.focus();return}}}
-  P={nick:n,role:offlineMode?"student":(own?"student":"pending"),fil:fil,ft:{}};try{localStorage.removeItem("rev:out")}catch(e){}sv("rev:profile",P);o.hidden=true;start();sync()};o.appendChild(g)
+ // L'ancien écran pseudo/code d'invitation n'est plus nécessaire : le profil
+ // personnel est créé à partir du prénom et du nom du compte authentifié.
+ if(!AU){welcome();return}
+ if(!P){var nm=AU.displayName||((AU.email||"").split("@")[0]||"Student"),pp=String(nm).trim().split(/\s+/);P={nick:String(nm).slice(0,40),firstName:pp.shift()||"",lastName:pp.join(" "),role:roleOf(AU.uid),fil:"ph",ft:{},lang:uiLang||"fr"};sv("rev:profile",P)}
+ start();sync()
 }
 connect();
 
